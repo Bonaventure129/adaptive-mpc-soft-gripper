@@ -1,0 +1,7 @@
+{
+  "package_name": "soft_gripper_interfaces",
+  "non_idl_tuples": [
+    "/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/src/soft_gripper_interfaces:msg/GripperState.msg",
+    "/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/src/soft_gripper_interfaces:msg/PressureCommand.msg"
+  ]
+}

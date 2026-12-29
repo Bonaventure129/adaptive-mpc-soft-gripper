@@ -1,0 +1,4 @@
+[console_scripts]
+dashboard = soft_gripper_control.dashboard:main
+pressure_controller = soft_gripper_control.pressure_controller:main
+sofa_bridge = soft_gripper_control.sofa_bridge:main

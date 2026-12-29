@@ -1,0 +1,2 @@
+time_s,pressure_Pa,x_m,y_m,z_m,vx_m_s,vy_m_s,vz_m_s,normal_force0_N,normal_force1_N,normal_force2_N,tip_displacement0_m,tip_displacement1_m,tip_displacement2_m,finger_finger_force_N,net_force_z_on_sphere_N,fingers_touching,status,pressure0_Pa,pressure1_Pa,pressure2_Pa
+0.02,8000.0,0.0,0.0,-0.048,0.0,0.0,0.0,0.0,0.0,0.0,0.0352306095258722,0.02113836571688167,0.028184487620160934,0.0,0.0,0,closing,10000.0,6000.0,8000.0

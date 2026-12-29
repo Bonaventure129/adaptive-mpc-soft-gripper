@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "soft_gripper_interfaces__py",
+		"source" : "/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces/soft_gripper_interfaces__py"
+	}
+}

@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from soft_gripper_interfaces/msg/PressureCommand.msg
+// generated code does not contain a copyright notice
+
+
+module soft_gripper_interfaces {
+  module msg {
+    typedef double double__3[3];
+    struct PressureCommand {
+      @verbatim (language="comment", text=
+        "step of the state this command answers")
+      uint32 step;
+
+      @verbatim (language="comment", text=
+        "Pa")
+      double__3 pressure;
+    };
+  };
+};

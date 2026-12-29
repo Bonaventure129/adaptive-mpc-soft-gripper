@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-6c227c95ae3f81e22dbb.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "soft_gripper_interfaces__py",
+					"jsonFile" : "directory-soft_gripper_interfaces__py-fb2f00cbf959e0049d24.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces/soft_gripper_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "soft_gripper_interfaces__rs",
+					"jsonFile" : "directory-soft_gripper_interfaces__rs-eb2aa70d7a95b6199864.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces/soft_gripper_interfaces__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "soft_gripper_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_soft_gripper_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_soft_gripper_interfaces_egg-14ad0746c05c2e1a6005.json",
+					"name" : "ament_cmake_python_build_soft_gripper_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_soft_gripper_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_soft_gripper_interfaces-3cdc507ac95138bb61f6.json",
+					"name" : "ament_cmake_python_copy_soft_gripper_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces-a38758968d0a31326d2e.json",
+					"name" : "soft_gripper_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__cpp-580b5924396d2b2fe901.json",
+					"name" : "soft_gripper_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "soft_gripper_interfaces__py::@a70327681f783d162ae7",
+					"jsonFile" : "target-soft_gripper_interfaces__py-2fe917fb3f6947b3cbaa.json",
+					"name" : "soft_gripper_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_generator_c-fb08fab13e695e0d8d9e.json",
+					"name" : "soft_gripper_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_generator_py-dccf75696cc631ef6a9c.json",
+					"name" : "soft_gripper_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_generator_type_description-072f119beb37a151a135.json",
+					"name" : "soft_gripper_interfaces__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_typesupport_c-4b63260fe9aa920da4d8.json",
+					"name" : "soft_gripper_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_typesupport_cpp-579846085dc122096a1b.json",
+					"name" : "soft_gripper_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_typesupport_fastrtps_c-230f085c223047a491d2.json",
+					"name" : "soft_gripper_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_typesupport_fastrtps_cpp-502a769467b9e150118b.json",
+					"name" : "soft_gripper_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_typesupport_introspection_c-d33f12efe8c7847ac2fb.json",
+					"name" : "soft_gripper_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces__rosidl_typesupport_introspection_cpp-4d0f0dcd8be68a93696d.json",
+					"name" : "soft_gripper_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "soft_gripper_interfaces__rs::@8fb88448a969e72e9472",
+					"jsonFile" : "target-soft_gripper_interfaces__rs-8d957c62ee705d26b486.json",
+					"name" : "soft_gripper_interfaces__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces_s__rosidl_typesupport_c-c0b0f8bab4d69b1b9f38.json",
+					"name" : "soft_gripper_interfaces_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces_s__rosidl_typesupport_fastrtps_c-01c6cab0bb18b4d28b10.json",
+					"name" : "soft_gripper_interfaces_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces_s__rosidl_typesupport_introspection_c-7642a9f3c330ee936396.json",
+					"name" : "soft_gripper_interfaces_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "soft_gripper_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-soft_gripper_interfaces_uninstall-32e10c306316d437f6b8.json",
+					"name" : "soft_gripper_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-dca231c5efd0017104da.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces",
+		"source" : "/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/src/soft_gripper_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

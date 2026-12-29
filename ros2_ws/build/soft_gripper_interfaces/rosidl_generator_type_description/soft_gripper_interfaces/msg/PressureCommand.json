@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "soft_gripper_interfaces/msg/PressureCommand",
+      "fields": [
+        {
+          "name": "step",
+          "type": {
+            "type_id": 7,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "pressure",
+          "type": {
+            "type_id": 59,
+            "capacity": 3,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "soft_gripper_interfaces/msg/PressureCommand",
+      "hash_string": "RIHS01_11b4d25774b33c47af383b473442424a6a463866c67e0ba3962f8d6db1d29db9"
+    }
+  ]
+}

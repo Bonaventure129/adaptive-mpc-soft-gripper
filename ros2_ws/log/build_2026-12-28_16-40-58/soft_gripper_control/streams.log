@@ -1,0 +1,47 @@
+[2.661s] Invoking command in '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/src/soft_gripper_control': AMENT_PREFIX_PATH=/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/soft_gripper_control build --build-base /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build install --record /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/install.log --install-scripts $base/lib/soft_gripper_control --single-version-externally-managed install_data
+[3.299s] running egg_info
+[3.299s] creating ../../build/soft_gripper_control/soft_gripper_control.egg-info
+[3.346s] writing ../../build/soft_gripper_control/soft_gripper_control.egg-info/PKG-INFO
+[3.346s] writing dependency_links to ../../build/soft_gripper_control/soft_gripper_control.egg-info/dependency_links.txt
+[3.346s] writing entry points to ../../build/soft_gripper_control/soft_gripper_control.egg-info/entry_points.txt
+[3.347s] writing requirements to ../../build/soft_gripper_control/soft_gripper_control.egg-info/requires.txt
+[3.347s] writing top-level names to ../../build/soft_gripper_control/soft_gripper_control.egg-info/top_level.txt
+[3.347s] writing manifest file '../../build/soft_gripper_control/soft_gripper_control.egg-info/SOURCES.txt'
+[3.442s] reading manifest file '../../build/soft_gripper_control/soft_gripper_control.egg-info/SOURCES.txt'
+[3.443s] writing manifest file '../../build/soft_gripper_control/soft_gripper_control.egg-info/SOURCES.txt'
+[3.443s] running build
+[3.443s] running build_py
+[3.443s] creating /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build
+[3.443s] creating /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib
+[3.444s] creating /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control
+[3.444s] copying soft_gripper_control/__init__.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control
+[3.444s] copying soft_gripper_control/pressure_controller.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control
+[3.444s] copying soft_gripper_control/dashboard.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control
+[3.444s] copying soft_gripper_control/sofa_bridge.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control
+[3.445s] running install
+[3.455s] running install_lib
+[3.502s] creating /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control
+[3.502s] copying /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control/__init__.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control
+[3.502s] copying /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control/pressure_controller.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control
+[3.503s] copying /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control/dashboard.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control
+[3.503s] copying /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build/lib/soft_gripper_control/sofa_bridge.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control
+[3.504s] byte-compiling /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control/__init__.py to __init__.cpython-312.pyc
+[3.504s] byte-compiling /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control/pressure_controller.py to pressure_controller.cpython-312.pyc
+[3.505s] byte-compiling /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control/dashboard.py to dashboard.cpython-312.pyc
+[3.507s] byte-compiling /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control/sofa_bridge.py to sofa_bridge.cpython-312.pyc
+[3.508s] running install_data
+[3.509s] creating /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/share/ament_index
+[3.509s] creating /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/share/ament_index/resource_index
+[3.509s] creating /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/share/ament_index/resource_index/packages
+[3.509s] copying resource/soft_gripper_control -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/share/ament_index/resource_index/packages
+[3.509s] copying package.xml -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/share/soft_gripper_control
+[3.510s] creating /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/share/soft_gripper_control/launch
+[3.511s] copying launch/sync.launch.py -> /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/share/soft_gripper_control/launch
+[3.511s] running install_egg_info
+[3.561s] Copying ../../build/soft_gripper_control/soft_gripper_control.egg-info to /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages/soft_gripper_control-0.1.0-py3.12.egg-info
+[3.562s] running install_scripts
+[3.866s] Installing dashboard script to /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/soft_gripper_control
+[3.866s] Installing pressure_controller script to /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/soft_gripper_control
+[3.866s] Installing sofa_bridge script to /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/soft_gripper_control
+[3.867s] writing list of installed files to '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/install.log'
+[3.914s] Invoked command in '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/src/soft_gripper_control' returned '0': AMENT_PREFIX_PATH=/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control/lib/python3.12/site-packages:/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/soft_gripper_control build --build-base /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/build install --record /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_control/install.log --install-scripts $base/lib/soft_gripper_control --single-version-externally-managed install_data

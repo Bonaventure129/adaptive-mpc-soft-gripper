@@ -1,0 +1,48 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from soft_gripper_interfaces/msg/GripperState.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "geometry_msgs/msg/Vector3.idl"
+#include "std_msgs/msg/Header.idl"
+
+module soft_gripper_interfaces {
+  module msg {
+    typedef double double__3[3];
+    @verbatim (language="comment", text=
+      "Everything measured after one simulation step, in one message")
+    struct GripperState {
+      @verbatim (language="comment", text=
+        "simulation time")
+      std_msgs::msg::Header header;
+
+      uint32 step;
+
+      @verbatim (language="comment", text=
+        "s")
+      double time_step;
+
+      @verbatim (language="comment", text=
+        "Pa, applied during this step")
+      double__3 pressure;
+
+      @verbatim (language="comment", text=
+        "N, normal force per finger")
+      double__3 contact_force;
+
+      @verbatim (language="comment", text=
+        "m, fingertip displacement")
+      double__3 deformation;
+
+      @verbatim (language="comment", text=
+        "object position, m")
+      geometry_msgs::msg::Point position;
+
+      @verbatim (language="comment", text=
+        "object velocity, m/s")
+      geometry_msgs::msg::Vector3 velocity;
+
+      boolean held;
+    };
+  };
+};

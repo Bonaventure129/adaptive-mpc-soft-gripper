@@ -1,0 +1,9 @@
+setup.py
+soft_gripper_interfaces/__init__.py
+soft_gripper_interfaces.egg-info/PKG-INFO
+soft_gripper_interfaces.egg-info/SOURCES.txt
+soft_gripper_interfaces.egg-info/dependency_links.txt
+soft_gripper_interfaces.egg-info/top_level.txt
+soft_gripper_interfaces/msg/__init__.py
+soft_gripper_interfaces/msg/_gripper_state.py
+soft_gripper_interfaces/msg/_pressure_command.py

@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+../../build/soft_gripper_control/soft_gripper_control.egg-info/PKG-INFO
+../../build/soft_gripper_control/soft_gripper_control.egg-info/SOURCES.txt
+../../build/soft_gripper_control/soft_gripper_control.egg-info/dependency_links.txt
+../../build/soft_gripper_control/soft_gripper_control.egg-info/entry_points.txt
+../../build/soft_gripper_control/soft_gripper_control.egg-info/requires.txt
+../../build/soft_gripper_control/soft_gripper_control.egg-info/top_level.txt
+launch/sync.launch.py
+resource/soft_gripper_control
+soft_gripper_control/__init__.py
+soft_gripper_control/dashboard.py
+soft_gripper_control/pressure_controller.py
+soft_gripper_control/sofa_bridge.py
