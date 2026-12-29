@@ -1,0 +1,12 @@
+time_s: 3.00
+time_step_s: 0.005
+first_contact_s: 0.41500000000000026
+peak_normal_force_N: 0.0242
+sphere_height_m: -0.0505
+net_contact_force_z_N: 0.0491
+sphere_weight_N: 0.0491
+object_elastic_rms_m: 0.001010
+object_peak_elastic_rms_m: 0.001014
+object_radial_comp_m: 0.000015
+fingers_touching: 3
+status: held

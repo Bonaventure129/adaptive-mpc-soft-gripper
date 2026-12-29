@@ -1,0 +1,9 @@
+time_s: 0.02
+time_step_s: 0.02
+first_contact_s: None
+peak_normal_force_N: 0.0000
+sphere_height_m: -0.0480
+net_contact_force_z_N: 0.0000
+sphere_weight_N: 0.2943
+fingers_touching: 0
+status: closing
