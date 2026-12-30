@@ -1,0 +1,180 @@
+[0.030s] Invoking command in '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces -- -j8 -l8
+[0.262s] [  2%] Built target soft_gripper_interfaces__rosidl_generator_type_description
+[0.265s] [  4%] Built target soft_gripper_interfaces__rs
+[0.316s] [  6%] Built target ament_cmake_python_copy_soft_gripper_interfaces
+[0.317s] [  6%] Built target soft_gripper_interfaces__cpp
+[0.340s] [ 24%] Built target soft_gripper_interfaces__rosidl_generator_c
+[0.397s] [ 33%] Built target soft_gripper_interfaces__rosidl_typesupport_c
+[0.401s] [ 42%] Built target soft_gripper_interfaces__rosidl_typesupport_introspection_c
+[0.407s] [ 51%] Built target soft_gripper_interfaces__rosidl_typesupport_fastrtps_c
+[0.409s] [ 60%] Built target soft_gripper_interfaces__rosidl_typesupport_introspection_cpp
+[0.410s] [ 68%] Built target soft_gripper_interfaces__rosidl_typesupport_cpp
+[0.410s] [ 77%] Built target soft_gripper_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.448s] [ 77%] Built target soft_gripper_interfaces
+[0.486s] [ 80%] Built target soft_gripper_interfaces__py
+[0.537s] [ 86%] Built target soft_gripper_interfaces__rosidl_generator_py
+[0.580s] [ 91%] Built target soft_gripper_interfaces_s__rosidl_typesupport_fastrtps_c
+[0.582s] [ 95%] Built target soft_gripper_interfaces_s__rosidl_typesupport_introspection_c
+[0.582s] [100%] Built target soft_gripper_interfaces_s__rosidl_typesupport_c
+[0.773s] running egg_info
+[0.815s] writing soft_gripper_interfaces.egg-info/PKG-INFO
+[0.815s] writing dependency_links to soft_gripper_interfaces.egg-info/dependency_links.txt
+[0.816s] writing top-level names to soft_gripper_interfaces.egg-info/top_level.txt
+[0.946s] reading manifest file 'soft_gripper_interfaces.egg-info/SOURCES.txt'
+[0.946s] writing manifest file 'soft_gripper_interfaces.egg-info/SOURCES.txt'
+[1.007s] [100%] Built target ament_cmake_python_build_soft_gripper_interfaces_egg
+[1.026s] Invoked command in '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces -- -j8 -l8
+[1.044s] Invoking command in '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces
+[1.061s] -- Install configuration: ""
+[1.062s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/ament_index/resource_index/rosidl_interfaces/soft_gripper_interfaces
+[1.063s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/msg/GripperState.json
+[1.063s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/msg/PressureCommand.json
+[1.064s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces
+[1.064s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg
+[1.064s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/rosidl_generator_c__visibility_control.h
+[1.064s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/gripper_state.h
+[1.065s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail
+[1.065s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__type_support.c
+[1.065s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__type_support.h
+[1.066s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__type_support.h
+[1.066s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__functions.h
+[1.066s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__description.c
+[1.066s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__functions.h
+[1.066s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__functions.c
+[1.066s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__struct.h
+[1.066s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__functions.c
+[1.067s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__description.c
+[1.067s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__struct.h
+[1.067s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__type_support.c
+[1.067s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/pressure_command.h
+[1.067s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/environment/library_path.sh
+[1.067s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/environment/library_path.dsv
+[1.067s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/libsoft_gripper_interfaces__rosidl_generator_c.so
+[1.068s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces
+[1.068s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg
+[1.068s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.068s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail
+[1.068s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__rosidl_typesupport_fastrtps_c.h
+[1.069s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__rosidl_typesupport_fastrtps_c.h
+[1.069s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/libsoft_gripper_interfaces__rosidl_typesupport_fastrtps_c.so
+[1.069s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces
+[1.069s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg
+[1.069s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/gripper_state.hpp
+[1.069s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__type_support.hpp
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__traits.hpp
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__builder.hpp
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__struct.hpp
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__type_support.hpp
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__traits.hpp
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__builder.hpp
+[1.070s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__struct.hpp
+[1.071s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/pressure_command.hpp
+[1.071s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces
+[1.071s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg
+[1.071s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.071s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail
+[1.071s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/dds_fastrtps
+[1.071s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__rosidl_typesupport_fastrtps_cpp.hpp
+[1.071s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__rosidl_typesupport_fastrtps_cpp.hpp
+[1.072s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/libsoft_gripper_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[1.072s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces
+[1.072s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg
+[1.072s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.072s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail
+[1.072s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__type_support.c
+[1.072s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__rosidl_typesupport_introspection_c.h
+[1.072s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__rosidl_typesupport_introspection_c.h
+[1.072s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__type_support.c
+[1.073s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/libsoft_gripper_interfaces__rosidl_typesupport_introspection_c.so
+[1.074s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/libsoft_gripper_interfaces__rosidl_typesupport_c.so
+[1.074s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces
+[1.074s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg
+[1.075s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail
+[1.075s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__rosidl_typesupport_introspection_cpp.hpp
+[1.075s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__rosidl_typesupport_introspection_cpp.hpp
+[1.075s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/gripper_state__type_support.cpp
+[1.075s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/include/soft_gripper_interfaces/soft_gripper_interfaces/msg/detail/pressure_command__type_support.cpp
+[1.076s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/libsoft_gripper_interfaces__rosidl_typesupport_introspection_cpp.so
+[1.077s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/libsoft_gripper_interfaces__rosidl_typesupport_cpp.so
+[1.077s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/environment/pythonpath.sh
+[1.077s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/environment/pythonpath.dsv
+[1.078s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces-0.1.0-py3.12.egg-info
+[1.078s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces-0.1.0-py3.12.egg-info/dependency_links.txt
+[1.078s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces-0.1.0-py3.12.egg-info/top_level.txt
+[1.078s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces-0.1.0-py3.12.egg-info/PKG-INFO
+[1.078s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces-0.1.0-py3.12.egg-info/SOURCES.txt
+[1.078s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces
+[1.079s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/_soft_gripper_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[1.079s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/soft_gripper_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[1.079s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/__init__.py
+[1.079s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/_soft_gripper_interfaces_s.ep.rosidl_typesupport_c.c
+[1.079s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/soft_gripper_interfaces_s__rosidl_typesupport_c.so
+[1.079s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/msg
+[1.079s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/msg/__init__.py
+[1.079s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/msg/_gripper_state.py
+[1.080s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/msg/_pressure_command_s.c
+[1.080s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/msg/_pressure_command.py
+[1.080s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/msg/_gripper_state_s.c
+[1.080s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/soft_gripper_interfaces_s__rosidl_typesupport_introspection_c.so
+[1.080s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/_soft_gripper_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.140s] Listing '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces'...
+[1.140s] Listing '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/msg'...
+[1.147s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/soft_gripper_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[1.148s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/soft_gripper_interfaces_s__rosidl_typesupport_introspection_c.so
+[1.149s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/python3.12/site-packages/soft_gripper_interfaces/soft_gripper_interfaces_s__rosidl_typesupport_c.so
+[1.149s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/lib/libsoft_gripper_interfaces__rosidl_generator_py.so
+[1.150s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/rust
+[1.150s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/rust/build.rs
+[1.150s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/rust/Cargo.toml
+[1.150s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/rust/src
+[1.151s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/rust/src/lib.rs
+[1.151s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/rust/src/msg.rs
+[1.151s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/rust/src/msg
+[1.151s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/rust/src/msg/rmw.rs
+[1.152s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/msg/GripperState.idl
+[1.152s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/msg/PressureCommand.idl
+[1.152s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/msg/GripperState.msg
+[1.152s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/msg/PressureCommand.msg
+[1.152s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/ament_index/resource_index/package_run_dependencies/soft_gripper_interfaces
+[1.153s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/ament_index/resource_index/parent_prefix_path/soft_gripper_interfaces
+[1.153s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/environment/ament_prefix_path.sh
+[1.153s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/environment/ament_prefix_path.dsv
+[1.153s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/environment/path.sh
+[1.153s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/environment/path.dsv
+[1.153s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/local_setup.bash
+[1.154s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/local_setup.sh
+[1.154s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/local_setup.zsh
+[1.154s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/local_setup.dsv
+[1.154s] -- Installing: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/package.dsv
+[1.154s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/ament_index/resource_index/packages/soft_gripper_interfaces
+[1.156s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_generator_cExport.cmake
+[1.156s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_generator_cExport-noconfig.cmake
+[1.157s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[1.157s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.158s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_generator_cppExport.cmake
+[1.158s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.158s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.159s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[1.159s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.160s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfaces__rosidl_typesupport_cExport.cmake
+[1.160s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[1.160s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[1.161s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.161s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfaces__rosidl_typesupport_cppExport.cmake
+[1.161s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[1.162s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_generator_pyExport.cmake
+[1.162s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/export_soft_gripper_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[1.162s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/rosidl_cmake-extras.cmake
+[1.162s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.163s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.163s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[1.163s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[1.163s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.163s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.163s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[1.164s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfacesConfig.cmake
+[1.164s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/cmake/soft_gripper_interfacesConfig-version.cmake
+[1.164s] -- Up-to-date: /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_interfaces/share/soft_gripper_interfaces/package.xml
+[1.167s] Invoked command in '/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/install/soft_gripper_control:/home/ugbah-awele-bonaventure/bumperbot_ws/install/bumperbot_py_examples:/home/ugbah-awele-bonaventure/scuttle_robot/install/scuttle_robot_py_examples:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ugbah-awele-bonaventure/soft_gripper_project/ros2_ws/build/soft_gripper_interfaces

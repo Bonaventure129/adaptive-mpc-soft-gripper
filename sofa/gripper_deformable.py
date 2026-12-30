@@ -9,6 +9,9 @@ PROJECT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MESH = os.path.join(PROJECT, "meshes", "gripper", "finger.npz")
 OBJECT_MESH = os.path.join(PROJECT, "meshes", "object", "sphere.npz")
 RUN_NAME = os.environ.get("GRIPPER_RUN_NAME", "deformable")
+SAVE_SNAPSHOT = os.environ.get("GRIPPER_SAVE_SNAPSHOT", "0") == "1"
+MAX_STEPS = int(os.environ.get("GRIPPER_MAX_STEPS", "0"))
+SIM_DURATION = float(os.environ.get("GRIPPER_SIM_DURATION", "3.0"))
 DT = 0.005                     # s, simulation time step
 
 N_FINGERS = 3
@@ -21,6 +24,7 @@ SPHERE_DEPTH = 0.048           # m below the finger bases
 SPHERE_MASS = 0.005            # kg, light enough for these very soft fingers
 OBJECT_YOUNG = float(os.environ.get("GRIPPER_OBJECT_YOUNG", "100000.0"))
 OBJECT_POISSON = 0.45          # nearly incompressible soft elastic object
+PATCH_CONE_DEG = 25.0          # angular radius around each finger axis for local dimple check
 FRICTION = 0.8
 YOUNG = 500000                 # Pa
 
@@ -54,19 +58,31 @@ class GraspController(Sofa.Core.Controller):
 
 
 class DataLogger(Sofa.Core.Controller):
-    """Writes one CSV row per step, plus a short summary file."""
+    """Writes one CSV row per step, plus a short summary and optional snapshot."""
 
     def __init__(self, solver, fingers, grasp, rest, obj_rest, dt, **kwargs):
         Sofa.Core.Controller.__init__(self, **kwargs)
         self.solver, self.fingers, self.grasp = solver, fingers, grasp
         self.obj_rest = np.asarray(obj_rest, dtype=float)
+        self.rest_center = self.obj_rest.mean(axis=0)
+        rest_rel = self.obj_rest - self.rest_center
+        self.rest_rad = np.linalg.norm(rest_rel, axis=1)
+        self.rest_dir = rest_rel / (self.rest_rad[:, None] + 1e-12)
+
+        cos_thresh = np.cos(np.deg2rad(PATCH_CONE_DEG))
+        self.patch_masks = []
+        for i in range(N_FINGERS):
+            angle = 2.0 * np.pi * i / N_FINGERS
+            axis = np.array([np.cos(angle), np.sin(angle), 0.0])
+            self.patch_masks.append((self.rest_dir @ axis) > cos_thresh)
+
         tip = rest[:, 0] > rest[:, 0].max() - 0.004     # fingertip nodes
         self.tip, self.dt = np.where(tip)[0], dt
         folder = os.path.join(PROJECT, "results", "gripper")
         os.makedirs(folder, exist_ok=True)
-        name = os.path.join(folder, f"{RUN_NAME}_dt{dt:.3f}")
-        self.summary = name + "_summary.txt"
-        self.file = open(name + "_grasp.csv", "w", newline="")
+        self.base_name = os.path.join(folder, f"{RUN_NAME}_dt{dt:.3f}")
+        self.summary = self.base_name + "_summary.txt"
+        self.file = open(self.base_name + "_grasp.csv", "w", newline="")
         self.writer = csv.writer(self.file)
         ids = range(len(fingers))
         self.writer.writerow(
@@ -77,9 +93,17 @@ class DataLogger(Sofa.Core.Controller):
             + ["finger_finger_force_N", "net_force_z_on_sphere_N",
                "fingers_touching", "status",
                "obj_mean_disp_m", "obj_max_disp_m",
-               "obj_elastic_rms_m", "obj_radial_comp_m"]
+               "obj_elastic_rms_m", "obj_kabsch_rms_m",
+               "obj_kabsch_max_m", "obj_kabsch_rot_deg",
+               "obj_radial_comp_m", "obj_kabsch_radial_comp_m",
+               "obj_patch_indent0_mm", "obj_patch_indent1_mm",
+               "obj_patch_indent2_mm", "obj_patch_indent_mean_mm"]
             + [f"pressure{i}_Pa" for i in ids])
-        self.first_grip, self.peak, self.peak_deform = None, 0.0, 0.0
+        self.first_grip, self.peak = None, 0.0
+        self.peak_deform, self.peak_kabsch = 0.0, 0.0
+        self.step_count = 0
+        self.last_snapshot = None
+        self.snapshot_saved = False
 
     def contact_forces(self):
         """Normal force per finger from the object, and net force on it."""
@@ -106,25 +130,104 @@ class DataLogger(Sofa.Core.Controller):
                         normal[i] += lam[row]
         return normal, between, total
 
+    @staticmethod
+    def _kabsch_transform(src, dst):
+        """Return aligned src, rotation R, and translation t mapping src -> dst."""
+        src_c = src.mean(axis=0)
+        dst_c = dst.mean(axis=0)
+        h = (src - src_c).T @ (dst - dst_c)
+        u, _, vt = np.linalg.svd(h)
+        d = np.linalg.det(vt.T @ u.T)
+        diag = np.diag([1.0, 1.0, 1.0 if d >= 0.0 else -1.0])
+        r = vt.T @ diag @ u.T
+        t = dst_c - r @ src_c
+        aligned = (src @ r.T) + t
+        cos_theta = np.clip((np.trace(r) - 1.0) * 0.5, -1.0, 1.0)
+        rot_deg = float(np.degrees(np.arccos(cos_theta)))
+        return aligned, r, t, rot_deg
+
+    def _radial_compression(self, points, ref_points):
+        center = points.mean(axis=0)
+        ref_center = ref_points.mean(axis=0)
+        vals = []
+        for i in range(N_FINGERS):
+            angle = 2.0 * np.pi * i / N_FINGERS
+            axis = np.array([np.cos(angle), np.sin(angle), 0.0])
+            proj_0 = np.abs((ref_points - ref_center) @ axis).max()
+            proj_t = np.abs((points - center) @ axis).max()
+            vals.append(max(0.0, proj_0 - proj_t))
+        return float(np.mean(vals))
+
+    def _patch_indentations_mm(self, pos_aligned):
+        """Local inward radial dimple (mm) per finger contact patch."""
+        aligned_rad = np.linalg.norm(pos_aligned - self.rest_center, axis=1)
+        indents = []
+        for mask in self.patch_masks:
+            if np.any(mask):
+                val = float((self.rest_rad[mask] - aligned_rad[mask]).max() * 1e3)
+                indents.append(max(0.0, val))
+            else:
+                indents.append(0.0)
+        return indents, float(np.mean(indents))
+
     def compute_deformation(self, pos):
-        """Separate rigid translation from elastic deformation relative to x0."""
+        """Compute translation-removed, Kabsch-aligned, and local patch metrics."""
         u = pos - self.obj_rest
         u_mean = u.mean(axis=0)
         u_rel = u - u_mean
         mean_disp = float(np.linalg.norm(u, axis=1).mean())
         max_disp = float(np.linalg.norm(u, axis=1).max())
         elastic_rms = float(np.sqrt(np.mean(np.sum(u_rel ** 2, axis=1))))
+        raw_radial_comp = self._radial_compression(pos, self.obj_rest)
 
-        center_t = pos.mean(axis=0)
-        rest_center = self.obj_rest.mean(axis=0)
-        radial_comp = []
-        for i in range(N_FINGERS):
-            angle = 2.0 * np.pi * i / N_FINGERS
-            axis = np.array([np.cos(angle), np.sin(angle), 0.0])
-            proj_0 = np.abs((self.obj_rest - rest_center) @ axis).max()
-            proj_t = np.abs((pos - center_t) @ axis).max()
-            radial_comp.append(max(0.0, proj_0 - proj_t))
-        return mean_disp, max_disp, elastic_rms, float(np.mean(radial_comp))
+        if np.all(np.isfinite(pos)) and len(pos) >= 3:
+            try:
+                pos_aligned, r_mat, t_vec, rot_deg = self._kabsch_transform(
+                    pos, self.obj_rest
+                )
+                u_kabsch = pos_aligned - self.obj_rest
+                kabsch_rms = float(np.sqrt(np.mean(np.sum(u_kabsch ** 2, axis=1))))
+                kabsch_max = float(np.linalg.norm(u_kabsch, axis=1).max())
+                kabsch_radial_comp = self._radial_compression(
+                    pos_aligned, self.obj_rest
+                )
+                patch_indents_mm, patch_mean_mm = self._patch_indentations_mm(
+                    pos_aligned
+                )
+                self.last_snapshot = {
+                    "time_s": np.array([self.grasp.time]),
+                    "object_young_Pa": np.array([OBJECT_YOUNG]),
+                    "obj_rest": self.obj_rest.copy(),
+                    "pos_final": pos.copy(),
+                    "pos_aligned_final": pos_aligned.copy(),
+                    "R_final": r_mat,
+                    "t_final": t_vec,
+                    "rot_deg_final": np.array([rot_deg]),
+                    "patch_indent_mm_final": np.array(patch_indents_mm),
+                }
+            except np.linalg.LinAlgError:
+                kabsch_rms, kabsch_max = elastic_rms, max_disp
+                rot_deg = 0.0
+                kabsch_radial_comp = raw_radial_comp
+                patch_indents_mm, patch_mean_mm = [0.0] * N_FINGERS, 0.0
+        else:
+            kabsch_rms, kabsch_max = elastic_rms, max_disp
+            rot_deg = 0.0
+            kabsch_radial_comp = raw_radial_comp
+            patch_indents_mm, patch_mean_mm = [0.0] * N_FINGERS, 0.0
+
+        return (mean_disp, max_disp, elastic_rms,
+                kabsch_rms, kabsch_max, rot_deg,
+                raw_radial_comp, kabsch_radial_comp,
+                patch_indents_mm, patch_mean_mm)
+
+    def _write_snapshot_if_needed(self):
+        if not SAVE_SNAPSHOT or self.snapshot_saved or self.last_snapshot is None:
+            return
+        snap_path = self.base_name + "_snapshot.npz"
+        np.savez(snap_path, **self.last_snapshot)
+        self.snapshot_saved = True
+        print(f"Saved snapshot: {snap_path}", flush=True)
 
     def onAnimateEndEvent(self, event):
         t, pressure = self.grasp.time, self.grasp.pressure
@@ -135,8 +238,12 @@ class DataLogger(Sofa.Core.Controller):
         normal, between, total = self.contact_forces()
         tips = [np.linalg.norm((f.position.value - f.rest_position.value)
                                [self.tip].mean(0)) for f in self.fingers]
-        mean_disp, max_disp, elastic_rms, radial_comp = self.compute_deformation(pos)
+        (mean_disp, max_disp, elastic_rms,
+         kabsch_rms, kabsch_max, rot_deg,
+         raw_radial_comp, kabsch_radial_comp,
+         patch_indents_mm, patch_mean_mm) = self.compute_deformation(pos)
         self.peak_deform = max(self.peak_deform, elastic_rms)
+        self.peak_kabsch = max(self.peak_kabsch, kabsch_rms)
 
         touching = int((normal > 0.005).sum())
         if position[2] < -(SPHERE_DEPTH + 0.05):
@@ -154,7 +261,9 @@ class DataLogger(Sofa.Core.Controller):
         self.writer.writerow(
             [round(t, 4), pressure, *position, *velocity, *normal, *tips,
              between, total[2], touching, status,
-             mean_disp, max_disp, elastic_rms, radial_comp,
+             mean_disp, max_disp, elastic_rms, kabsch_rms, kabsch_max,
+             rot_deg, raw_radial_comp, kabsch_radial_comp,
+             *patch_indents_mm, patch_mean_mm,
              *self.grasp.finger_pressures])
         self.file.flush()
         self.latest = {
@@ -165,8 +274,15 @@ class DataLogger(Sofa.Core.Controller):
             "position": [float(v) for v in position],
             "velocity": [float(v) for v in velocity],
             "held": status == "held",
-            "object_deformation_m": elastic_rms,
-            "object_radial_compression_m": radial_comp,
+            "object_deformation_m": kabsch_rms,
+            "object_elastic_rms_m": elastic_rms,
+            "object_kabsch_rms_m": kabsch_rms,
+            "object_kabsch_max_m": kabsch_max,
+            "object_kabsch_rot_deg": rot_deg,
+            "object_radial_compression_m": kabsch_radial_comp,
+            "object_raw_radial_compression_m": raw_radial_comp,
+            "object_patch_indent_mm": patch_indents_mm,
+            "object_patch_indent_mean_mm": patch_mean_mm,
         }
         with open(self.summary, "w") as f:
             f.write(f"time_s: {t:.2f}\ntime_step_s: {self.dt}\n"
@@ -178,15 +294,36 @@ class DataLogger(Sofa.Core.Controller):
                     f"object_young_Pa: {OBJECT_YOUNG:.1f}\n"
                     f"object_elastic_rms_m: {elastic_rms:.6f}\n"
                     f"object_peak_elastic_rms_m: {self.peak_deform:.6f}\n"
-                    f"object_radial_comp_m: {radial_comp:.6f}\n"
+                    f"object_kabsch_rms_m: {kabsch_rms:.6f}\n"
+                    f"object_peak_kabsch_rms_m: {self.peak_kabsch:.6f}\n"
+                    f"object_kabsch_max_m: {kabsch_max:.6f}\n"
+                    f"object_kabsch_rot_deg: {rot_deg:.4f}\n"
+                    f"object_radial_comp_m: {raw_radial_comp:.6f}\n"
+                    f"object_kabsch_radial_comp_m: {kabsch_radial_comp:.6f}\n"
+                    f"object_patch_indent_mm: {[round(v, 5) for v in patch_indents_mm]}\n"
+                    f"object_patch_indent_mean_mm: {patch_mean_mm:.5f}\n"
                     f"fingers_touching: {touching}\nstatus: {status}\n")
 
+        self.step_count += 1
+        reached_steps = MAX_STEPS > 0 and self.step_count >= MAX_STEPS
+        reached_time = SIM_DURATION > 0 and t >= SIM_DURATION - 1e-9
+        if reached_steps or reached_time:
+            self._write_snapshot_if_needed()
+
+    def onSimulationEndEvent(self, event):
+        self._write_snapshot_if_needed()
+        self.close()
+
     def close(self):
+        self._write_snapshot_if_needed()
         if hasattr(self, "file") and not self.file.closed:
             self.file.close()
 
     def __del__(self):
-        self.close()
+        try:
+            self.close()
+        except Exception:
+            pass
 
 
 def place(points, angle):
