@@ -1,0 +1,1204 @@
+[INFO]    [runSofa] PluginRepository paths = /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib:/home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins
+[INFO]    [runSofa] DataRepository paths = /home/ugbah-awele-bonaventure/SOFA/v26.06.00/share/sofa:/home/ugbah-awele-bonaventure/SOFA/v26.06.00/share/sofa/examples:/home/ugbah-awele-bonaventure/SOFA/v26.06.00/share/sofa:/home/ugbah-awele-bonaventure/SOFA/v26.06.00/share/sofa/examples:/home/ugbah-awele-bonaventure/SOFA/v26.06.00/share/sofa/icons
+[INFO]    [runSofa] runSofaDataRepository paths = /home/ugbah-awele-bonaventure/SOFA/v26.06.00/share/sofa/gui/runSofa:/home/ugbah-awele-bonaventure/SOFA/v26.06.00/share/sofa/gui/runSofa
+[INFO]    [GUIManager] Registered batch as a GUI.
+[INFO]    [SofaPython3] Initializing with python version 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]
+[INFO]    [SofaPython3] Registering a scene loader for [.py, .py3, .pyscn, .py3scn] files.
+[INFO]    [SofaPython3] Initializing python
+[INFO]    [SofaPython3] Added '/home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/SofaPython3/lib/python3/site-packages' to sys.path
+---------------------------------------
+Checking SOFA_ROOT and SOFAPYTHON3_ROOT
+Using environment variable SOFA_ROOT: /home/ugbah-awele-bonaventure/SOFA/v26.06.00
+---------------------------------------
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/SofaPython3/lib/libSofaPython3.so
+[INFO]    [runSofa] Loading automatically plugin list in /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/plugin_list.conf
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.ODESolver.Forward.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.ODESolver.Backward.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.ODESolver.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.IO.Mesh.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.IO.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Playback.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.SceneUtility.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Topology.Container.Constant.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Topology.Container.Dynamic.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Topology.Container.Grid.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Topology.Container.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Topology.Mapping.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Topology.Utility.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Topology.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Visual.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.LinearSystem.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.LinearSolver.Iterative.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.LinearSolver.Ordering.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.LinearSolver.Direct.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.LinearSolver.Preconditioner.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.LinearSolver.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Mass.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Diffusion.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Mapping.Linear.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Mapping.NonLinear.so
+[DEPRECATED] [Sofa.Component.Mapping.MappedMatrix] This plugin is deprecated and will be removed in the future.
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Mapping.MappedMatrix.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Mapping.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.StateContainer.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.SolidMechanics.Spring.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.SolidMechanics.FEM.Elastic.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.SolidMechanics.FEM.HyperElastic.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.SolidMechanics.FEM.NonUniform.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.SolidMechanics.FEM.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.SolidMechanics.TensorMass.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.SolidMechanics.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Constraint.Lagrangian.Model.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Constraint.Lagrangian.Correction.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Constraint.Lagrangian.Solver.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Constraint.Lagrangian.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Constraint.Projective.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Constraint.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.AnimationLoop.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.MechanicalLoad.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Collision.Geometry.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Collision.Detection.Algorithm.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Collision.Detection.Intersection.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Collision.Detection.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Collision.Response.Mapper.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Collision.Response.Contact.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Collision.Response.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Collision.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Setting.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Controller.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Engine.Analyze.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Engine.Generate.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Engine.Select.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Engine.Transform.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Engine.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.Haptics.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.Component.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.GL.Component.Rendering2D.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.GL.Component.Rendering3D.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.GL.Component.Engine.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.GL.Component.Shader.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.GL.Component.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.GUI.Component.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/libSofa.GUI.Batch.so
+[INFO]    [GUIManager] Registered glfw as a GUI.
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/SofaGLFW/lib/libSofaGLFW.so
+[INFO]    [SofaPython3] Added '/home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/SofaGLFW/lib/python3/site-packages' to sys.path
+[INFO]    [GUIManager] Registered imgui as a GUI.
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/SofaImGui/lib/libSofaImGui.so
+[INFO]    [SofaPython3] Added '/home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/SofaImGui/lib/python3/site-packages' to sys.path
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/MultiThreading/lib/libMultiThreading.so
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/Sofa.Metis/lib/libSofa.Metis.so
+[INFO]    [PluginManager] 71 plugins have been loaded from /home/ugbah-awele-bonaventure/SOFA/v26.06.00/lib/plugin_list.conf
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/STLIB/lib/libSTLIB.so
+[INFO]    [SofaPython3] Added '/home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/STLIB/lib/python3/site-packages' to sys.path
+[INFO]    [PluginManager] Loaded plugin: /home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/SoftRobots/lib/libSoftRobots.so
+[INFO]    [SofaPython3] Added '/home/ugbah-awele-bonaventure/SOFA/v26.06.00/plugins/SoftRobots/lib/python3/site-packages' to sys.path
+
+========== SOFA CONTACT INSPECTION (scene_init) ==========
+Root node: root
+
+NODE: root
+  OBJECT: RequiredPlugin
+  TYPE: RequiredPlugin
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'pluginName', 'suffixMap', 'stopAfterFirstNameFound', 'stopAfterFirstSuffixFound', 'requireOne', 'requireAll', 'loadedPlugins']
+  OBJECT: VisualStyle
+  TYPE: VisualStyle
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'displayFlags']
+  OBJECT: InteractiveCamera
+  TYPE: InteractiveCamera
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'orientation', 'lookAt', 'distance', 'fieldOfView', 'zNear', 'zFar', 'computeZClip', 'minBBox', 'maxBBox', 'widthViewport', 'heightViewport', 'projectionType', 'activated', 'fixedLookAt', 'modelViewMatrix', 'projectionMatrix', 'zoomSpeed', 'panSpeed', 'pivot']
+  OBJECT: FreeMotionAnimationLoop
+  TYPE: FreeMotionAnimationLoop
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'computeBoundingBox', 'nbThreads', 'taskSchedulerType', 'solveVelocityConstraintFirst', 'threadSafeVisitor', 'parallelCollisionDetectionAndFreeMotion', 'parallelODESolving']
+  OBJECT: BlockGaussSeidelConstraintSolver
+  TYPE: BlockGaussSeidelConstraintSolver
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'maxIterations', 'tolerance', 'sor', 'regularizationTerm', 'scaleTolerance', 'allVerified', 'computeGraphs', 'graphErrors', 'graphConstraints', 'graphForces', 'graphViolations', 'currentNumConstraints', 'currentNumConstraintGroups', 'currentIterations', 'currentError', 'constraintForces', 'computeConstraintForces', 'nbThreads', 'taskSchedulerType', 'multithreading', 'useSVDForRegularization', 'svdSingularValueNullSpaceCriteriaFactor', 'svdSingularVectorNullSpaceCriteriaFactor']
+  OBJECT: CollisionPipeline
+  TYPE: CollisionPipeline
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelDetection', 'verbose', 'draw', 'depth']
+  OBJECT: BruteForceBroadPhase
+  TYPE: BruteForceBroadPhase
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'box']
+  OBJECT: BVHNarrowPhase
+  TYPE: BVHNarrowPhase
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+  OBJECT: LocalMinDistance
+  TYPE: LocalMinDistance
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'alarmDistance', 'contactDistance', 'filterIntersection', 'angleCone', 'coneFactor', 'useLMDFilters']
+  OBJECT: CollisionResponse
+  TYPE: CollisionResponse
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'response', 'responseParams']
+  OBJECT: controller
+  TYPE: GraspController
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+  OBJECT: logger
+  TYPE: DataLogger
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+
+  NODE: finger0
+    OBJECT: EulerImplicitSolver
+    TYPE: EulerImplicitSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'rayleighMass', 'vdamping', 'firstOrder', 'trapezoidalScheme', 'solveConstraint', 'threadSafeVisitor', 'computeResidual', 'residual']
+    OBJECT: SparseLDLSolver
+    TYPE: SparseLDLSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelInverseProduct', 'factorizationInvalidation', 'precomputeSymbolicDecomposition', 'L_nnz']
+    OBJECT: topology
+    TYPE: TetrahedronSetTopologyContainer
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'checkTopology', 'nbPoints', 'edges', 'checkConnexity', 'triangles', 'createTriangleArray', 'tetrahedra']
+    OBJECT: dofs
+    TYPE: MechanicalObject
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+    OBJECT: UniformMass
+    TYPE: UniformMass
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'separateGravity', 'rayleighMass', 'vertexMass', 'totalMass', 'filename', 'showGravityCenter', 'showAxisSizeFactor', 'compute_mapping_inertia', 'showInitialCenterOfGravity', 'showX0', 'localRange', 'indices', 'preserveTotalMass']
+    OBJECT: TetrahedronFEMForceField
+    TYPE: TetrahedronFEMForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'poissonRatio', 'youngModulus', 'initialPoints', 'method', 'localStiffnessFactor', 'updateStiffnessMatrix', 'computeGlobalMatrix', 'plasticMaxThreshold', 'plasticYieldThreshold', 'plasticCreep', 'gatherPt', 'gatherBsize', 'drawHeterogeneousTetra', 'computeVonMisesStress', 'vonMisesPerElement', 'vonMisesPerNode', 'vonMisesStressColors', 'showStressColorMap', 'showStressAlpha', 'showVonMisesStressPerNode', 'showVonMisesStressPerNodeColorMap', 'showVonMisesStressPerElement', 'showElementGapScale', 'updateStiffness']
+    OBJECT: RestShapeSpringsForceField
+    TYPE: RestShapeSpringsForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'points', 'stiffness', 'angularStiffness', 'pivot_points', 'external_points', 'recompute_indices', 'drawSpring', 'springColor', 'activeDirections']
+    OBJECT: LinearSolverConstraintCorrection
+    TYPE: LinearSolverConstraintCorrection
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'wire_optimization', 'regularizationTerm']
+
+    NODE: cavity
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+      OBJECT: SurfacePressureConstraint
+      TYPE: SurfacePressureConstraint
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime', 'triangles', 'quads', 'initialCavityVolume', 'cavityVolume', 'flipNormal', 'pressure', 'maxPressure', 'minPressure', 'eqPressure', 'maxPressureVariation', 'volumeGrowth', 'maxVolumeGrowth', 'minVolumeGrowth', 'eqVolumeGrowth', 'maxVolumeGrowthVariation', 'drawPressure', 'drawScale', 'value', 'valueIndex', 'valueType']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: contact
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+      OBJECT: TriangleCollisionModel
+      TYPE: TriangleCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'useCurvature']
+      OBJECT: LineCollisionModel
+      TYPE: LineCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'displayFreePosition']
+      OBJECT: PointCollisionModel
+      TYPE: PointCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'displayFreePosition']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: visual
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+  NODE: finger1
+    OBJECT: EulerImplicitSolver
+    TYPE: EulerImplicitSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'rayleighMass', 'vdamping', 'firstOrder', 'trapezoidalScheme', 'solveConstraint', 'threadSafeVisitor', 'computeResidual', 'residual']
+    OBJECT: SparseLDLSolver
+    TYPE: SparseLDLSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelInverseProduct', 'factorizationInvalidation', 'precomputeSymbolicDecomposition', 'L_nnz']
+    OBJECT: topology
+    TYPE: TetrahedronSetTopologyContainer
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'checkTopology', 'nbPoints', 'edges', 'checkConnexity', 'triangles', 'createTriangleArray', 'tetrahedra']
+    OBJECT: dofs
+    TYPE: MechanicalObject
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+    OBJECT: UniformMass
+    TYPE: UniformMass
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'separateGravity', 'rayleighMass', 'vertexMass', 'totalMass', 'filename', 'showGravityCenter', 'showAxisSizeFactor', 'compute_mapping_inertia', 'showInitialCenterOfGravity', 'showX0', 'localRange', 'indices', 'preserveTotalMass']
+    OBJECT: TetrahedronFEMForceField
+    TYPE: TetrahedronFEMForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'poissonRatio', 'youngModulus', 'initialPoints', 'method', 'localStiffnessFactor', 'updateStiffnessMatrix', 'computeGlobalMatrix', 'plasticMaxThreshold', 'plasticYieldThreshold', 'plasticCreep', 'gatherPt', 'gatherBsize', 'drawHeterogeneousTetra', 'computeVonMisesStress', 'vonMisesPerElement', 'vonMisesPerNode', 'vonMisesStressColors', 'showStressColorMap', 'showStressAlpha', 'showVonMisesStressPerNode', 'showVonMisesStressPerNodeColorMap', 'showVonMisesStressPerElement', 'showElementGapScale', 'updateStiffness']
+    OBJECT: RestShapeSpringsForceField
+    TYPE: RestShapeSpringsForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'points', 'stiffness', 'angularStiffness', 'pivot_points', 'external_points', 'recompute_indices', 'drawSpring', 'springColor', 'activeDirections']
+    OBJECT: LinearSolverConstraintCorrection
+    TYPE: LinearSolverConstraintCorrection
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'wire_optimization', 'regularizationTerm']
+
+    NODE: cavity
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+      OBJECT: SurfacePressureConstraint
+      TYPE: SurfacePressureConstraint
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime', 'triangles', 'quads', 'initialCavityVolume', 'cavityVolume', 'flipNormal', 'pressure', 'maxPressure', 'minPressure', 'eqPressure', 'maxPressureVariation', 'volumeGrowth', 'maxVolumeGrowth', 'minVolumeGrowth', 'eqVolumeGrowth', 'maxVolumeGrowthVariation', 'drawPressure', 'drawScale', 'value', 'valueIndex', 'valueType']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: contact
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+      OBJECT: TriangleCollisionModel
+      TYPE: TriangleCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'useCurvature']
+      OBJECT: LineCollisionModel
+      TYPE: LineCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'displayFreePosition']
+      OBJECT: PointCollisionModel
+      TYPE: PointCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'displayFreePosition']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: visual
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+  NODE: finger2
+    OBJECT: EulerImplicitSolver
+    TYPE: EulerImplicitSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'rayleighMass', 'vdamping', 'firstOrder', 'trapezoidalScheme', 'solveConstraint', 'threadSafeVisitor', 'computeResidual', 'residual']
+    OBJECT: SparseLDLSolver
+    TYPE: SparseLDLSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelInverseProduct', 'factorizationInvalidation', 'precomputeSymbolicDecomposition', 'L_nnz']
+    OBJECT: topology
+    TYPE: TetrahedronSetTopologyContainer
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'checkTopology', 'nbPoints', 'edges', 'checkConnexity', 'triangles', 'createTriangleArray', 'tetrahedra']
+    OBJECT: dofs
+    TYPE: MechanicalObject
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+    OBJECT: UniformMass
+    TYPE: UniformMass
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'separateGravity', 'rayleighMass', 'vertexMass', 'totalMass', 'filename', 'showGravityCenter', 'showAxisSizeFactor', 'compute_mapping_inertia', 'showInitialCenterOfGravity', 'showX0', 'localRange', 'indices', 'preserveTotalMass']
+    OBJECT: TetrahedronFEMForceField
+    TYPE: TetrahedronFEMForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'poissonRatio', 'youngModulus', 'initialPoints', 'method', 'localStiffnessFactor', 'updateStiffnessMatrix', 'computeGlobalMatrix', 'plasticMaxThreshold', 'plasticYieldThreshold', 'plasticCreep', 'gatherPt', 'gatherBsize', 'drawHeterogeneousTetra', 'computeVonMisesStress', 'vonMisesPerElement', 'vonMisesPerNode', 'vonMisesStressColors', 'showStressColorMap', 'showStressAlpha', 'showVonMisesStressPerNode', 'showVonMisesStressPerNodeColorMap', 'showVonMisesStressPerElement', 'showElementGapScale', 'updateStiffness']
+    OBJECT: RestShapeSpringsForceField
+    TYPE: RestShapeSpringsForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'points', 'stiffness', 'angularStiffness', 'pivot_points', 'external_points', 'recompute_indices', 'drawSpring', 'springColor', 'activeDirections']
+    OBJECT: LinearSolverConstraintCorrection
+    TYPE: LinearSolverConstraintCorrection
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'wire_optimization', 'regularizationTerm']
+
+    NODE: cavity
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+      OBJECT: SurfacePressureConstraint
+      TYPE: SurfacePressureConstraint
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime', 'triangles', 'quads', 'initialCavityVolume', 'cavityVolume', 'flipNormal', 'pressure', 'maxPressure', 'minPressure', 'eqPressure', 'maxPressureVariation', 'volumeGrowth', 'maxVolumeGrowth', 'minVolumeGrowth', 'eqVolumeGrowth', 'maxVolumeGrowthVariation', 'drawPressure', 'drawScale', 'value', 'valueIndex', 'valueType']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: contact
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+      OBJECT: TriangleCollisionModel
+      TYPE: TriangleCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'useCurvature']
+      OBJECT: LineCollisionModel
+      TYPE: LineCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'displayFreePosition']
+      OBJECT: PointCollisionModel
+      TYPE: PointCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'displayFreePosition']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: visual
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+  NODE: sphere
+    OBJECT: EulerImplicitSolver
+    TYPE: EulerImplicitSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'rayleighMass', 'vdamping', 'firstOrder', 'trapezoidalScheme', 'solveConstraint', 'threadSafeVisitor', 'computeResidual', 'residual']
+    OBJECT: SparseLDLSolver
+    TYPE: SparseLDLSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelInverseProduct', 'factorizationInvalidation', 'precomputeSymbolicDecomposition', 'L_nnz']
+    OBJECT: topology
+    TYPE: TetrahedronSetTopologyContainer
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'checkTopology', 'nbPoints', 'edges', 'checkConnexity', 'triangles', 'createTriangleArray', 'tetrahedra']
+    OBJECT: dofs
+    TYPE: MechanicalObject
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+    OBJECT: UniformMass
+    TYPE: UniformMass
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'separateGravity', 'rayleighMass', 'vertexMass', 'totalMass', 'filename', 'showGravityCenter', 'showAxisSizeFactor', 'compute_mapping_inertia', 'showInitialCenterOfGravity', 'showX0', 'localRange', 'indices', 'preserveTotalMass']
+    OBJECT: TetrahedronFEMForceField
+    TYPE: TetrahedronFEMForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'poissonRatio', 'youngModulus', 'initialPoints', 'method', 'localStiffnessFactor', 'updateStiffnessMatrix', 'computeGlobalMatrix', 'plasticMaxThreshold', 'plasticYieldThreshold', 'plasticCreep', 'gatherPt', 'gatherBsize', 'drawHeterogeneousTetra', 'computeVonMisesStress', 'vonMisesPerElement', 'vonMisesPerNode', 'vonMisesStressColors', 'showStressColorMap', 'showStressAlpha', 'showVonMisesStressPerNode', 'showVonMisesStressPerNodeColorMap', 'showVonMisesStressPerElement', 'showElementGapScale', 'updateStiffness']
+    OBJECT: ConstantForceField
+    TYPE: ConstantForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'indices', 'indexFromEnd', 'forces', 'totalForce', 'showArrowSize', 'showColor']
+    OBJECT: LinearSolverConstraintCorrection
+    TYPE: LinearSolverConstraintCorrection
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'wire_optimization', 'regularizationTerm']
+
+    NODE: collision
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve']
+      OBJECT: TriangleCollisionModel
+      TYPE: TriangleCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'useCurvature']
+      OBJECT: LineCollisionModel
+      TYPE: LineCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'displayFreePosition']
+      OBJECT: PointCollisionModel
+      TYPE: PointCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'displayFreePosition']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: visual
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+  NODE: mount
+
+    NODE: hub
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: wrist
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: clamp0
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: post0
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: arm0
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: clamp1
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: post1
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: arm1
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: clamp2
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: post2
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: arm2
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+--- Candidate Collision / Constraint / Solver Objects ---
+  [root] BlockGaussSeidelConstraintSolver (BlockGaussSeidelConstraintSolver) -> ['graphConstraints', 'graphForces', 'currentNumConstraints', 'currentNumConstraintGroups', 'constraintForces', 'computeConstraintForces']
+  [root] CollisionPipeline (CollisionPipeline) -> []
+  [root] BruteForceBroadPhase (BruteForceBroadPhase) -> []
+  [root] BVHNarrowPhase (BVHNarrowPhase) -> []
+  [root] CollisionResponse (CollisionResponse) -> []
+  [finger0] EulerImplicitSolver (EulerImplicitSolver) -> ['solveConstraint']
+  [finger0] SparseLDLSolver (SparseLDLSolver) -> ['precomputeSymbolicDecomposition']
+  [finger0] LinearSolverConstraintCorrection (LinearSolverConstraintCorrection) -> []
+  [cavity] SurfacePressureConstraint (SurfacePressureConstraint) -> ['constraintIndex', 'flipNormal']
+  [contact] TriangleCollisionModel (TriangleCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals']
+  [contact] LineCollisionModel (LineCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'displayFreePosition']
+  [contact] PointCollisionModel (PointCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals', 'displayFreePosition']
+  [finger1] EulerImplicitSolver (EulerImplicitSolver) -> ['solveConstraint']
+  [finger1] SparseLDLSolver (SparseLDLSolver) -> ['precomputeSymbolicDecomposition']
+  [finger1] LinearSolverConstraintCorrection (LinearSolverConstraintCorrection) -> []
+  [cavity] SurfacePressureConstraint (SurfacePressureConstraint) -> ['constraintIndex', 'flipNormal']
+  [contact] TriangleCollisionModel (TriangleCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals']
+  [contact] LineCollisionModel (LineCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'displayFreePosition']
+  [contact] PointCollisionModel (PointCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals', 'displayFreePosition']
+  [finger2] EulerImplicitSolver (EulerImplicitSolver) -> ['solveConstraint']
+  [finger2] SparseLDLSolver (SparseLDLSolver) -> ['precomputeSymbolicDecomposition']
+  [finger2] LinearSolverConstraintCorrection (LinearSolverConstraintCorrection) -> []
+  [cavity] SurfacePressureConstraint (SurfacePressureConstraint) -> ['constraintIndex', 'flipNormal']
+  [contact] TriangleCollisionModel (TriangleCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals']
+  [contact] LineCollisionModel (LineCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'displayFreePosition']
+  [contact] PointCollisionModel (PointCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals', 'displayFreePosition']
+  [sphere] EulerImplicitSolver (EulerImplicitSolver) -> ['solveConstraint']
+  [sphere] SparseLDLSolver (SparseLDLSolver) -> ['precomputeSymbolicDecomposition']
+  [sphere] LinearSolverConstraintCorrection (LinearSolverConstraintCorrection) -> []
+  [collision] TriangleCollisionModel (TriangleCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals']
+  [collision] LineCollisionModel (LineCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'displayFreePosition']
+  [collision] PointCollisionModel (PointCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals', 'displayFreePosition']
+========== END INSPECTION ==========
+
+[INFO]    [SceneCheckerVisitor] Validating node "root" with checks: [SceneCheckCollisionPipelineAndModels, SceneCheckCollisionResponse, SceneCheckDeprecatedComponents, SceneCheckDuplicatedName, SceneCheckEmptyNodeName, SceneCheckMapping, SceneCheckMissingRequiredPlugin, SceneCheckSpecialCharacters, SceneCheckUsingAlias, SceneCheckMultithreading]
+[SUGGESTION] [SceneCheckMultithreading] This scene is using components implemented sequentially while a parallel implementation is available. Using the parallel implementation may improve the performances. Here is the list of sequential components in your scene and their parallel equivalent:   
+	BVHNarrowPhase -> ParallelBVHNarrowPhase  
+	BruteForceBroadPhase -> ParallelBruteForceBroadPhase  
+	TetrahedronFEMForceField[Vec3d] -> ParallelTetrahedronFEMForceField[Vec3d]  
+
+[INFO]    [SceneCheckerVisitor] Finished validating node "root".
+[INFO]    [BatchGUI] Computing 160 iterations.  
+
+[INFO]    [BatchGUI] Processing.  
+
+[?25l[#-------------------------------------------------] 1/160[#-------------------------------------------------] 2/160[#-------------------------------------------------] 3/160[##------------------------------------------------] 4/160[##------------------------------------------------] 5/160[##------------------------------------------------] 6/160[###-----------------------------------------------] 7/160[###-----------------------------------------------] 8/160t=0.05 s  pressure=0.8 kPa  sphere height=-48.1 mm
+[###-----------------------------------------------] 9/160[####----------------------------------------------] 10/160[####----------------------------------------------] 11/160[####----------------------------------------------] 12/160[#####---------------------------------------------] 13/160[#####---------------------------------------------] 14/160[#####---------------------------------------------] 15/160[######--------------------------------------------] 16/160[######--------------------------------------------] 17/160[######--------------------------------------------] 18/160t=0.10 s  pressure=1.6 kPa  sphere height=-48.1 mm
+[######--------------------------------------------] 19/160[#######-------------------------------------------] 20/160[#######-------------------------------------------] 21/160[#######-------------------------------------------] 22/160[########------------------------------------------] 23/160[########------------------------------------------] 24/160[########------------------------------------------] 25/160[#########-----------------------------------------] 26/160[#########-----------------------------------------] 27/160[#########-----------------------------------------] 28/160t=0.15 s  pressure=2.4 kPa  sphere height=-48.1 mm
+[##########----------------------------------------] 29/160[##########----------------------------------------] 30/160[##########----------------------------------------] 31/160[###########---------------------------------------] 32/160[###########---------------------------------------] 33/160[###########---------------------------------------] 34/160[###########---------------------------------------] 35/160[############--------------------------------------] 36/160[############--------------------------------------] 37/160[############--------------------------------------] 38/160t=0.20 s  pressure=3.2 kPa  sphere height=-48.1 mm
+[#############-------------------------------------] 39/160[#############-------------------------------------] 40/160[#############-------------------------------------] 41/160[##############------------------------------------] 42/160[##############------------------------------------] 43/160[##############------------------------------------] 44/160[###############-----------------------------------] 45/160[###############-----------------------------------] 46/160[###############-----------------------------------] 47/160[################----------------------------------] 48/160t=0.25 s  pressure=4.0 kPa  sphere height=-48.1 mm
+[################----------------------------------] 49/160[################----------------------------------] 50/160[################----------------------------------] 51/160[#################---------------------------------] 52/160[#################---------------------------------] 53/160[#################---------------------------------] 54/160[##################--------------------------------] 55/160[##################--------------------------------] 56/160[##################--------------------------------] 57/160[###################-------------------------------] 58/160t=0.30 s  pressure=4.8 kPa  sphere height=-48.1 mm
+[###################-------------------------------] 59/160[###################-------------------------------] 60/160[####################------------------------------] 61/160[####################------------------------------] 62/160[####################------------------------------] 63/160[#####################-----------------------------] 64/160[#####################-----------------------------] 65/160[#####################-----------------------------] 66/160[#####################-----------------------------] 67/160[######################----------------------------] 68/160t=0.35 s  pressure=5.6 kPa  sphere height=-48.0 mm
+[######################----------------------------] 69/160[######################----------------------------] 70/160[#######################---------------------------] 71/160[#######################---------------------------] 72/160[#######################---------------------------] 73/160[########################--------------------------] 74/160[########################--------------------------] 75/160[########################--------------------------] 76/160[#########################-------------------------] 77/160[#########################-------------------------] 78/160t=0.40 s  pressure=6.4 kPa  sphere height=-48.4 mm
+[#########################-------------------------] 79/160[##########################------------------------] 80/160[##########################------------------------] 81/160[##########################------------------------] 82/160[##########################------------------------] 83/160[###########################-----------------------] 84/160[###########################-----------------------] 85/160[###########################-----------------------] 86/160[############################----------------------] 87/160[############################----------------------] 88/160t=0.45 s  pressure=7.2 kPa  sphere height=-49.5 mm
+[############################----------------------] 89/160[#############################---------------------] 90/160[#############################---------------------] 91/160[#############################---------------------] 92/160[##############################--------------------] 93/160[##############################--------------------] 94/160[##############################--------------------] 95/160[###############################-------------------] 96/160[###############################-------------------] 97/160[###############################-------------------] 98/160t=0.50 s  pressure=8.0 kPa  sphere height=-49.9 mm
+[###############################-------------------] 99/160[################################------------------] 100/160[################################------------------] 101/160[################################------------------] 102/160[#################################-----------------] 103/160[#################################-----------------] 104/160[#################################-----------------] 105/160[##################################----------------] 106/160[##################################----------------] 107/160[##################################----------------] 108/160t=0.55 s  pressure=8.8 kPa  sphere height=-49.9 mm
+[###################################---------------] 109/160[###################################---------------] 110/160[###################################---------------] 111/160[####################################--------------] 112/160[####################################--------------] 113/160[####################################--------------] 114/160[####################################--------------] 115/160[#####################################-------------] 116/160[#####################################-------------] 117/160[#####################################-------------] 118/160t=0.60 s  pressure=9.6 kPa  sphere height=-49.9 mm
+
+========== SOFA CONTACT INSPECTION (active_contact_t=0.60s) ==========
+Root node: root
+
+NODE: root
+  OBJECT: DefaultVisualManagerLoop
+  TYPE: DefaultVisualManagerLoop
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable']
+  OBJECT: RequiredPlugin
+  TYPE: RequiredPlugin
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'pluginName', 'suffixMap', 'stopAfterFirstNameFound', 'stopAfterFirstSuffixFound', 'requireOne', 'requireAll', 'loadedPlugins']
+  OBJECT: VisualStyle
+  TYPE: VisualStyle
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'displayFlags']
+  OBJECT: InteractiveCamera
+  TYPE: InteractiveCamera
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'orientation', 'lookAt', 'distance', 'fieldOfView', 'zNear', 'zFar', 'computeZClip', 'minBBox', 'maxBBox', 'widthViewport', 'heightViewport', 'projectionType', 'activated', 'fixedLookAt', 'modelViewMatrix', 'projectionMatrix', 'zoomSpeed', 'panSpeed', 'pivot']
+  OBJECT: FreeMotionAnimationLoop
+  TYPE: FreeMotionAnimationLoop
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'computeBoundingBox', 'nbThreads', 'taskSchedulerType', 'solveVelocityConstraintFirst', 'threadSafeVisitor', 'parallelCollisionDetectionAndFreeMotion', 'parallelODESolving']
+  OBJECT: BlockGaussSeidelConstraintSolver
+  TYPE: BlockGaussSeidelConstraintSolver
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'maxIterations', 'tolerance', 'sor', 'regularizationTerm', 'scaleTolerance', 'allVerified', 'computeGraphs', 'graphErrors', 'graphConstraints', 'graphForces', 'graphViolations', 'currentNumConstraints', 'currentNumConstraintGroups', 'currentIterations', 'currentError', 'constraintForces', 'computeConstraintForces', 'nbThreads', 'taskSchedulerType', 'multithreading', 'useSVDForRegularization', 'svdSingularValueNullSpaceCriteriaFactor', 'svdSingularVectorNullSpaceCriteriaFactor']
+  OBJECT: CollisionPipeline
+  TYPE: CollisionPipeline
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelDetection', 'verbose', 'draw', 'depth']
+  OBJECT: BruteForceBroadPhase
+  TYPE: BruteForceBroadPhase
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'box']
+  OBJECT: BVHNarrowPhase
+  TYPE: BVHNarrowPhase
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+  OBJECT: LocalMinDistance
+  TYPE: LocalMinDistance
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'alarmDistance', 'contactDistance', 'filterIntersection', 'angleCone', 'coneFactor', 'useLMDFilters']
+  OBJECT: CollisionResponse
+  TYPE: CollisionResponse
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'response', 'responseParams']
+  OBJECT: controller
+  TYPE: GraspController
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+  OBJECT: logger
+  TYPE: DataLogger
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+  OBJECT: rosLink
+  TYPE: RosLink
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+  OBJECT: TriangleCollisionModel-PointCollisionModel
+  TYPE: FrictionContact
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'tol', 'mu']
+  OBJECT: TriangleCollisionModel-PointCollisionModel
+  TYPE: UnilateralLagrangianConstraint
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime']
+  OBJECT: TriangleCollisionModel-PointCollisionModel
+  TYPE: FrictionContact
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'tol', 'mu']
+  OBJECT: TriangleCollisionModel-PointCollisionModel
+  TYPE: UnilateralLagrangianConstraint
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime']
+  OBJECT: LineCollisionModel-PointCollisionModel
+  TYPE: FrictionContact
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'tol', 'mu']
+  OBJECT: LineCollisionModel-PointCollisionModel
+  TYPE: UnilateralLagrangianConstraint
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime']
+  OBJECT: LineCollisionModel-LineCollisionModel
+  TYPE: FrictionContact
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'tol', 'mu']
+  OBJECT: LineCollisionModel-LineCollisionModel
+  TYPE: UnilateralLagrangianConstraint
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime']
+  OBJECT: LineCollisionModel-LineCollisionModel
+  TYPE: FrictionContact
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'tol', 'mu']
+  OBJECT: LineCollisionModel-LineCollisionModel
+  TYPE: UnilateralLagrangianConstraint
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime']
+  OBJECT: LineCollisionModel-LineCollisionModel
+  TYPE: FrictionContact
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'tol', 'mu']
+  OBJECT: LineCollisionModel-LineCollisionModel
+  TYPE: UnilateralLagrangianConstraint
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime']
+  OBJECT: TriangleCollisionModel-PointCollisionModel
+  TYPE: FrictionContact
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'tol', 'mu']
+  OBJECT: TriangleCollisionModel-PointCollisionModel
+  TYPE: UnilateralLagrangianConstraint
+  DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime']
+
+  NODE: finger0
+    OBJECT: EulerImplicitSolver
+    TYPE: EulerImplicitSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'rayleighMass', 'vdamping', 'firstOrder', 'trapezoidalScheme', 'solveConstraint', 'threadSafeVisitor', 'computeResidual', 'residual']
+    OBJECT: SparseLDLSolver
+    TYPE: SparseLDLSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelInverseProduct', 'factorizationInvalidation', 'precomputeSymbolicDecomposition', 'L_nnz']
+    OBJECT: topology
+    TYPE: TetrahedronSetTopologyContainer
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'checkTopology', 'nbPoints', 'edges', 'checkConnexity', 'triangles', 'createTriangleArray', 'tetrahedra']
+    OBJECT: dofs
+    TYPE: MechanicalObject
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+    OBJECT: UniformMass
+    TYPE: UniformMass
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'separateGravity', 'rayleighMass', 'vertexMass', 'totalMass', 'filename', 'showGravityCenter', 'showAxisSizeFactor', 'compute_mapping_inertia', 'showInitialCenterOfGravity', 'showX0', 'localRange', 'indices', 'preserveTotalMass']
+    OBJECT: TetrahedronFEMForceField
+    TYPE: TetrahedronFEMForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'poissonRatio', 'youngModulus', 'initialPoints', 'method', 'localStiffnessFactor', 'updateStiffnessMatrix', 'computeGlobalMatrix', 'plasticMaxThreshold', 'plasticYieldThreshold', 'plasticCreep', 'gatherPt', 'gatherBsize', 'drawHeterogeneousTetra', 'computeVonMisesStress', 'vonMisesPerElement', 'vonMisesPerNode', 'vonMisesStressColors', 'showStressColorMap', 'showStressAlpha', 'showVonMisesStressPerNode', 'showVonMisesStressPerNodeColorMap', 'showVonMisesStressPerElement', 'showElementGapScale', 'updateStiffness']
+    OBJECT: RestShapeSpringsForceField
+    TYPE: RestShapeSpringsForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'points', 'stiffness', 'angularStiffness', 'pivot_points', 'external_points', 'recompute_indices', 'drawSpring', 'springColor', 'activeDirections']
+    OBJECT: LinearSolverConstraintCorrection
+    TYPE: LinearSolverConstraintCorrection
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'wire_optimization', 'regularizationTerm']
+    OBJECT: MatrixLinearSystem1
+    TYPE: MatrixLinearSystem
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'matrixSize', 'enableAssembly', 'factorizationInvalidation', 'assembleStiffness', 'assembleMass', 'assembleDamping', 'assembleGeometricStiffness', 'applyProjectiveConstraints', 'applyMappedComponents', 'checkIndices', 'parallelAssemblyIndependentMatrices']
+    OBJECT: MetisOrderingMethod
+    TYPE: MetisOrderingMethod
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+
+    NODE: cavity
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+      OBJECT: SurfacePressureConstraint
+      TYPE: SurfacePressureConstraint
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime', 'triangles', 'quads', 'initialCavityVolume', 'cavityVolume', 'flipNormal', 'pressure', 'maxPressure', 'minPressure', 'eqPressure', 'maxPressureVariation', 'volumeGrowth', 'maxVolumeGrowth', 'minVolumeGrowth', 'eqVolumeGrowth', 'maxVolumeGrowthVariation', 'drawPressure', 'drawScale', 'value', 'valueIndex', 'valueType']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: contact
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+      OBJECT: TriangleCollisionModel
+      TYPE: TriangleCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'useCurvature']
+      OBJECT: LineCollisionModel
+      TYPE: LineCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'displayFreePosition']
+      OBJECT: PointCollisionModel
+      TYPE: PointCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'displayFreePosition']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: TriangleCollisionModel-PointCollisionModel
+        OBJECT: fa37JncCHryDsbz
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: hMaiRrV41mtzxlY
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: LineCollisionModel-LineCollisionModel
+        OBJECT: tKLHIGhIh5JuWcF
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: y3eKIwYxEF3V7Z8
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: LineCollisionModel-PointCollisionModel
+        OBJECT: Qn92F2q9UatPR1G
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: TFRdHgd5n5ffS4g
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: visual
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+  NODE: finger1
+    OBJECT: EulerImplicitSolver
+    TYPE: EulerImplicitSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'rayleighMass', 'vdamping', 'firstOrder', 'trapezoidalScheme', 'solveConstraint', 'threadSafeVisitor', 'computeResidual', 'residual']
+    OBJECT: SparseLDLSolver
+    TYPE: SparseLDLSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelInverseProduct', 'factorizationInvalidation', 'precomputeSymbolicDecomposition', 'L_nnz']
+    OBJECT: topology
+    TYPE: TetrahedronSetTopologyContainer
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'checkTopology', 'nbPoints', 'edges', 'checkConnexity', 'triangles', 'createTriangleArray', 'tetrahedra']
+    OBJECT: dofs
+    TYPE: MechanicalObject
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+    OBJECT: UniformMass
+    TYPE: UniformMass
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'separateGravity', 'rayleighMass', 'vertexMass', 'totalMass', 'filename', 'showGravityCenter', 'showAxisSizeFactor', 'compute_mapping_inertia', 'showInitialCenterOfGravity', 'showX0', 'localRange', 'indices', 'preserveTotalMass']
+    OBJECT: TetrahedronFEMForceField
+    TYPE: TetrahedronFEMForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'poissonRatio', 'youngModulus', 'initialPoints', 'method', 'localStiffnessFactor', 'updateStiffnessMatrix', 'computeGlobalMatrix', 'plasticMaxThreshold', 'plasticYieldThreshold', 'plasticCreep', 'gatherPt', 'gatherBsize', 'drawHeterogeneousTetra', 'computeVonMisesStress', 'vonMisesPerElement', 'vonMisesPerNode', 'vonMisesStressColors', 'showStressColorMap', 'showStressAlpha', 'showVonMisesStressPerNode', 'showVonMisesStressPerNodeColorMap', 'showVonMisesStressPerElement', 'showElementGapScale', 'updateStiffness']
+    OBJECT: RestShapeSpringsForceField
+    TYPE: RestShapeSpringsForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'points', 'stiffness', 'angularStiffness', 'pivot_points', 'external_points', 'recompute_indices', 'drawSpring', 'springColor', 'activeDirections']
+    OBJECT: LinearSolverConstraintCorrection
+    TYPE: LinearSolverConstraintCorrection
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'wire_optimization', 'regularizationTerm']
+    OBJECT: MatrixLinearSystem1
+    TYPE: MatrixLinearSystem
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'matrixSize', 'enableAssembly', 'factorizationInvalidation', 'assembleStiffness', 'assembleMass', 'assembleDamping', 'assembleGeometricStiffness', 'applyProjectiveConstraints', 'applyMappedComponents', 'checkIndices', 'parallelAssemblyIndependentMatrices']
+    OBJECT: MetisOrderingMethod
+    TYPE: MetisOrderingMethod
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+
+    NODE: cavity
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+      OBJECT: SurfacePressureConstraint
+      TYPE: SurfacePressureConstraint
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime', 'triangles', 'quads', 'initialCavityVolume', 'cavityVolume', 'flipNormal', 'pressure', 'maxPressure', 'minPressure', 'eqPressure', 'maxPressureVariation', 'volumeGrowth', 'maxVolumeGrowth', 'minVolumeGrowth', 'eqVolumeGrowth', 'maxVolumeGrowthVariation', 'drawPressure', 'drawScale', 'value', 'valueIndex', 'valueType']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: contact
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+      OBJECT: TriangleCollisionModel
+      TYPE: TriangleCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'useCurvature']
+      OBJECT: LineCollisionModel
+      TYPE: LineCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'displayFreePosition']
+      OBJECT: PointCollisionModel
+      TYPE: PointCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'displayFreePosition']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: TriangleCollisionModel-PointCollisionModel
+        OBJECT: KTx0nFe1IX5tjH2
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: OiNJj8YL8rqDiZS
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: LineCollisionModel-LineCollisionModel
+        OBJECT: CSQ7GX33A8WhGwR
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: S3QrBgOChWKCDa6
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: visual
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+  NODE: finger2
+    OBJECT: EulerImplicitSolver
+    TYPE: EulerImplicitSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'rayleighMass', 'vdamping', 'firstOrder', 'trapezoidalScheme', 'solveConstraint', 'threadSafeVisitor', 'computeResidual', 'residual']
+    OBJECT: SparseLDLSolver
+    TYPE: SparseLDLSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelInverseProduct', 'factorizationInvalidation', 'precomputeSymbolicDecomposition', 'L_nnz']
+    OBJECT: topology
+    TYPE: TetrahedronSetTopologyContainer
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'checkTopology', 'nbPoints', 'edges', 'checkConnexity', 'triangles', 'createTriangleArray', 'tetrahedra']
+    OBJECT: dofs
+    TYPE: MechanicalObject
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+    OBJECT: UniformMass
+    TYPE: UniformMass
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'separateGravity', 'rayleighMass', 'vertexMass', 'totalMass', 'filename', 'showGravityCenter', 'showAxisSizeFactor', 'compute_mapping_inertia', 'showInitialCenterOfGravity', 'showX0', 'localRange', 'indices', 'preserveTotalMass']
+    OBJECT: TetrahedronFEMForceField
+    TYPE: TetrahedronFEMForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'poissonRatio', 'youngModulus', 'initialPoints', 'method', 'localStiffnessFactor', 'updateStiffnessMatrix', 'computeGlobalMatrix', 'plasticMaxThreshold', 'plasticYieldThreshold', 'plasticCreep', 'gatherPt', 'gatherBsize', 'drawHeterogeneousTetra', 'computeVonMisesStress', 'vonMisesPerElement', 'vonMisesPerNode', 'vonMisesStressColors', 'showStressColorMap', 'showStressAlpha', 'showVonMisesStressPerNode', 'showVonMisesStressPerNodeColorMap', 'showVonMisesStressPerElement', 'showElementGapScale', 'updateStiffness']
+    OBJECT: RestShapeSpringsForceField
+    TYPE: RestShapeSpringsForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'points', 'stiffness', 'angularStiffness', 'pivot_points', 'external_points', 'recompute_indices', 'drawSpring', 'springColor', 'activeDirections']
+    OBJECT: LinearSolverConstraintCorrection
+    TYPE: LinearSolverConstraintCorrection
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'wire_optimization', 'regularizationTerm']
+    OBJECT: MatrixLinearSystem1
+    TYPE: MatrixLinearSystem
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'matrixSize', 'enableAssembly', 'factorizationInvalidation', 'assembleStiffness', 'assembleMass', 'assembleDamping', 'assembleGeometricStiffness', 'applyProjectiveConstraints', 'applyMappedComponents', 'checkIndices', 'parallelAssemblyIndependentMatrices']
+    OBJECT: MetisOrderingMethod
+    TYPE: MetisOrderingMethod
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+
+    NODE: cavity
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+      OBJECT: SurfacePressureConstraint
+      TYPE: SurfacePressureConstraint
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'group', 'constraintIndex', 'endTime', 'triangles', 'quads', 'initialCavityVolume', 'cavityVolume', 'flipNormal', 'pressure', 'maxPressure', 'minPressure', 'eqPressure', 'maxPressureVariation', 'volumeGrowth', 'maxVolumeGrowth', 'minVolumeGrowth', 'eqVolumeGrowth', 'maxVolumeGrowthVariation', 'drawPressure', 'drawScale', 'value', 'valueIndex', 'valueType']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: contact
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+      OBJECT: TriangleCollisionModel
+      TYPE: TriangleCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'useCurvature']
+      OBJECT: LineCollisionModel
+      TYPE: LineCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'displayFreePosition']
+      OBJECT: PointCollisionModel
+      TYPE: PointCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'displayFreePosition']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: TriangleCollisionModel-PointCollisionModel
+        OBJECT: vKWrO72tK0LK0e1
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: v8kP07U20o0J90x
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: LineCollisionModel-LineCollisionModel
+        OBJECT: UG67LaSXd5tUbO4
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: UuEa0X9Q5mVwG4J
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: visual
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+  NODE: sphere
+    OBJECT: EulerImplicitSolver
+    TYPE: EulerImplicitSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'rayleighMass', 'vdamping', 'firstOrder', 'trapezoidalScheme', 'solveConstraint', 'threadSafeVisitor', 'computeResidual', 'residual']
+    OBJECT: SparseLDLSolver
+    TYPE: SparseLDLSolver
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'nbThreads', 'taskSchedulerType', 'parallelInverseProduct', 'factorizationInvalidation', 'precomputeSymbolicDecomposition', 'L_nnz']
+    OBJECT: topology
+    TYPE: TetrahedronSetTopologyContainer
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'checkTopology', 'nbPoints', 'edges', 'checkConnexity', 'triangles', 'createTriangleArray', 'tetrahedra']
+    OBJECT: dofs
+    TYPE: MechanicalObject
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+    OBJECT: UniformMass
+    TYPE: UniformMass
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'separateGravity', 'rayleighMass', 'vertexMass', 'totalMass', 'filename', 'showGravityCenter', 'showAxisSizeFactor', 'compute_mapping_inertia', 'showInitialCenterOfGravity', 'showX0', 'localRange', 'indices', 'preserveTotalMass']
+    OBJECT: TetrahedronFEMForceField
+    TYPE: TetrahedronFEMForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'poissonRatio', 'youngModulus', 'initialPoints', 'method', 'localStiffnessFactor', 'updateStiffnessMatrix', 'computeGlobalMatrix', 'plasticMaxThreshold', 'plasticYieldThreshold', 'plasticCreep', 'gatherPt', 'gatherBsize', 'drawHeterogeneousTetra', 'computeVonMisesStress', 'vonMisesPerElement', 'vonMisesPerNode', 'vonMisesStressColors', 'showStressColorMap', 'showStressAlpha', 'showVonMisesStressPerNode', 'showVonMisesStressPerNodeColorMap', 'showVonMisesStressPerElement', 'showElementGapScale', 'updateStiffness']
+    OBJECT: ConstantForceField
+    TYPE: ConstantForceField
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'rayleighStiffness', 'indices', 'indexFromEnd', 'forces', 'totalForce', 'showArrowSize', 'showColor']
+    OBJECT: LinearSolverConstraintCorrection
+    TYPE: LinearSolverConstraintCorrection
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'wire_optimization', 'regularizationTerm']
+    OBJECT: MatrixLinearSystem1
+    TYPE: MatrixLinearSystem
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'matrixSize', 'enableAssembly', 'factorizationInvalidation', 'assembleStiffness', 'assembleMass', 'assembleDamping', 'assembleGeometricStiffness', 'applyProjectiveConstraints', 'applyMappedComponents', 'checkIndices', 'parallelAssemblyIndependentMatrices']
+    OBJECT: MetisOrderingMethod
+    TYPE: MetisOrderingMethod
+    DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening']
+
+    NODE: collision
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: MechanicalObject
+      TYPE: MechanicalObject
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'dforce(V_DERIV)', 'lambda', 'constraint_dx', 'solution', 'RHS']
+      OBJECT: TriangleCollisionModel
+      TYPE: TriangleCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'useCurvature']
+      OBJECT: LineCollisionModel
+      TYPE: LineCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'displayFreePosition']
+      OBJECT: PointCollisionModel
+      TYPE: PointCollisionModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'active', 'moving', 'simulated', 'selfCollision', 'contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'color', 'group', 'numberOfContacts', 'bothSide', 'computeNormals', 'displayFreePosition']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: LineCollisionModel-LineCollisionModel
+        OBJECT: A0GWXIIwo7J4ogH
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: ETPVzxlFrXL8b7m
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: LineCollisionModel-LineCollisionModel
+        OBJECT: kZfoEDAmGTXXqqv
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: zKae6opGY4i6bYu
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+      NODE: LineCollisionModel-LineCollisionModel
+        OBJECT: qc4M3tt2un4cDzd
+        TYPE: MechanicalObject
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'position', 'velocity', 'force', 'rest_position', 'externalForce', 'derivX', 'free_position', 'free_velocity', 'constraint', 'mappingJacobian', 'reset_position', 'reset_velocity', 'restScale', 'useTopology', 'showObject', 'showObjectScale', 'showIndices', 'showIndicesScale', 'showVectors', 'showVectorsScale', 'drawMode', 'showColor', 'translation', 'rotation', 'scale3d', 'translation2', 'rotation2', 'size', 'reserve', 'lambda', 'constraint_dx', 'null(V_DERIV)', 'dforce(V_DERIV)', 'solution', 'RHS']
+        OBJECT: AZ6Cu86nAyYDamC
+        TYPE: BarycentricMapping
+        DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+    NODE: visual
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+      OBJECT: BarycentricMapping
+      TYPE: BarycentricMapping
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'mapForces', 'mapConstraints', 'mapMasses', 'mapMatrices', 'applyRestPosition', 'useRestPosition']
+
+  NODE: mount
+
+    NODE: hub
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: wrist
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: clamp0
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: post0
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: arm0
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: clamp1
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: post1
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: arm1
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: clamp2
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: post2
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+    NODE: arm2
+      OBJECT: topology
+      TYPE: MeshTopology
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'filename', 'position', 'edges', 'triangles', 'quads', 'tetrahedra', 'hexahedra', 'prisms', 'pyramids', 'uv', 'computeAllBuffers', 'drawEdges', 'drawTriangles', 'drawQuads', 'drawTetrahedra', 'drawHexahedra']
+      OBJECT: OglModel
+      TYPE: OglModel
+      DATA FIELDS: ['name', 'printLog', 'tags', 'bbox', 'componentState', 'listening', 'enable', 'position', 'restPosition', 'normal', 'initRestPositions', 'useNormals', 'updateNormals', 'computeTangents', 'updateTangents', 'computeTextureCoordinates', 'handleDynamicTopology', 'fixMergedUVSeams', 'keepLines', 'vertices', 'texcoords', 'tangents', 'bitangents', 'edges', 'triangles', 'quads', 'vertPosIdx', 'vertNormIdx', 'filename', 'texturename', 'translation', 'rotation', 'scale3d', 'scaleTex', 'translationTex', 'material', 'putOnlyTexCoords', 'srgbTexturing', 'materials', 'groups', 'blendTranslucency', 'premultipliedAlpha', 'writeZTransparent', 'alphaBlend', 'depthTest', 'cullFace', 'lineWidth', 'pointSize', 'lineSmooth', 'pointSmooth', 'primitiveType', 'blendEquation', 'sfactor', 'dfactor']
+
+--- Candidate Collision / Constraint / Solver Objects ---
+  [root] BlockGaussSeidelConstraintSolver (BlockGaussSeidelConstraintSolver) -> ['graphConstraints', 'graphForces', 'currentNumConstraints', 'currentNumConstraintGroups', 'constraintForces', 'computeConstraintForces']
+  [root] CollisionPipeline (CollisionPipeline) -> []
+  [root] BruteForceBroadPhase (BruteForceBroadPhase) -> []
+  [root] BVHNarrowPhase (BVHNarrowPhase) -> []
+  [root] CollisionResponse (CollisionResponse) -> []
+  [root] TriangleCollisionModel-PointCollisionModel (FrictionContact) -> []
+  [root] TriangleCollisionModel-PointCollisionModel (UnilateralLagrangianConstraint) -> ['constraintIndex']
+  [root] TriangleCollisionModel-PointCollisionModel (FrictionContact) -> []
+  [root] TriangleCollisionModel-PointCollisionModel (UnilateralLagrangianConstraint) -> ['constraintIndex']
+  [root] LineCollisionModel-PointCollisionModel (FrictionContact) -> []
+  [root] LineCollisionModel-PointCollisionModel (UnilateralLagrangianConstraint) -> ['constraintIndex']
+  [root] LineCollisionModel-LineCollisionModel (FrictionContact) -> []
+  [root] LineCollisionModel-LineCollisionModel (UnilateralLagrangianConstraint) -> ['constraintIndex']
+  [root] LineCollisionModel-LineCollisionModel (FrictionContact) -> []
+  [root] LineCollisionModel-LineCollisionModel (UnilateralLagrangianConstraint) -> ['constraintIndex']
+  [root] LineCollisionModel-LineCollisionModel (FrictionContact) -> []
+  [root] LineCollisionModel-LineCollisionModel (UnilateralLagrangianConstraint) -> ['constraintIndex']
+  [root] TriangleCollisionModel-PointCollisionModel (FrictionContact) -> []
+  [root] TriangleCollisionModel-PointCollisionModel (UnilateralLagrangianConstraint) -> ['constraintIndex']
+  [finger0] EulerImplicitSolver (EulerImplicitSolver) -> ['solveConstraint']
+  [finger0] SparseLDLSolver (SparseLDLSolver) -> ['precomputeSymbolicDecomposition']
+  [finger0] LinearSolverConstraintCorrection (LinearSolverConstraintCorrection) -> []
+  [cavity] SurfacePressureConstraint (SurfacePressureConstraint) -> ['constraintIndex', 'flipNormal']
+  [contact] TriangleCollisionModel (TriangleCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals']
+  [contact] LineCollisionModel (LineCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'displayFreePosition']
+  [contact] PointCollisionModel (PointCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals', 'displayFreePosition']
+  [finger1] EulerImplicitSolver (EulerImplicitSolver) -> ['solveConstraint']
+  [finger1] SparseLDLSolver (SparseLDLSolver) -> ['precomputeSymbolicDecomposition']
+  [finger1] LinearSolverConstraintCorrection (LinearSolverConstraintCorrection) -> []
+  [cavity] SurfacePressureConstraint (SurfacePressureConstraint) -> ['constraintIndex', 'flipNormal']
+  [contact] TriangleCollisionModel (TriangleCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals']
+  [contact] LineCollisionModel (LineCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'displayFreePosition']
+  [contact] PointCollisionModel (PointCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals', 'displayFreePosition']
+  [finger2] EulerImplicitSolver (EulerImplicitSolver) -> ['solveConstraint']
+  [finger2] SparseLDLSolver (SparseLDLSolver) -> ['precomputeSymbolicDecomposition']
+  [finger2] LinearSolverConstraintCorrection (LinearSolverConstraintCorrection) -> []
+  [cavity] SurfacePressureConstraint (SurfacePressureConstraint) -> ['constraintIndex', 'flipNormal']
+  [contact] TriangleCollisionModel (TriangleCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals']
+  [contact] LineCollisionModel (LineCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'displayFreePosition']
+  [contact] PointCollisionModel (PointCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals', 'displayFreePosition']
+  [sphere] EulerImplicitSolver (EulerImplicitSolver) -> ['solveConstraint']
+  [sphere] SparseLDLSolver (SparseLDLSolver) -> ['precomputeSymbolicDecomposition']
+  [sphere] LinearSolverConstraintCorrection (LinearSolverConstraintCorrection) -> []
+  [collision] TriangleCollisionModel (TriangleCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals']
+  [collision] LineCollisionModel (LineCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'displayFreePosition']
+  [collision] PointCollisionModel (PointCollisionModel) -> ['contactDistance', 'contactStiffness', 'contactFriction', 'contactRestitution', 'contactResponse', 'numberOfContacts', 'computeNormals', 'displayFreePosition']
+========== END INSPECTION ==========
+
+
+=== LIVE CONTACT INSPECTION (t=0.60s) ===
+=== SOLVER ===
+currentNumConstraints: 48
+currentNumConstraintGroups: 18
+constraintForces: len=48, value=[ 9.02396797e-03 -1.11144007e-04 -2.84503697e-03  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  7.99816465e-03 -2.05825494e-03  5.37760521e-04
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  0.00000000e+00  0.00000000e+00
+  0.00000000e+00  0.00000000e+00  7.91724721e-03  2.59685572e-03
+ -2.78060510e-04  7.20000000e+03  4.80000000e+03  6.00000000e+03]
+
+=== COLLISION MODELS ===
+finger0 TriangleCollisionModel contacts: 1 distance: 0.0
+finger0 LineCollisionModel contacts: 2 distance: 0.0
+finger0 PointCollisionModel contacts: 0 distance: 0.0
+finger1 TriangleCollisionModel contacts: 1 distance: 0.0
+finger1 LineCollisionModel contacts: 1 distance: 0.0
+finger1 PointCollisionModel contacts: 0 distance: 0.0
+finger2 TriangleCollisionModel contacts: 1 distance: 0.0
+finger2 LineCollisionModel contacts: 1 distance: 0.0
+finger2 PointCollisionModel contacts: 0 distance: 0.0
+sphere TriangleCollisionModel contacts: 0 distance: 0.0
+sphere LineCollisionModel contacts: 3 distance: 0.0
+sphere PointCollisionModel contacts: 4 distance: 0.0
+=== END LIVE CONTACT INSPECTION ===
+
+[######################################------------] 119/160[######################################------------] 120/160[######################################------------] 121/160[#######################################-----------] 122/160[#######################################-----------] 123/160[#######################################-----------] 124/160[########################################----------] 125/160[########################################----------] 126/160[########################################----------] 127/160[#########################################---------] 128/160t=0.65 s  pressure=10.4 kPa  sphere height=-49.9 mm
+[#########################################---------] 129/160[#########################################---------] 130/160[#########################################---------] 131/160[##########################################--------] 132/160[##########################################--------] 133/160[##########################################--------] 134/160[###########################################-------] 135/160[###########################################-------] 136/160[###########################################-------] 137/160[############################################------] 138/160t=0.70 s  pressure=11.2 kPa  sphere height=-49.9 mm
+[############################################------] 139/160[############################################------] 140/160[#############################################-----] 141/160[#############################################-----] 142/160[#############################################-----] 143/160[##############################################----] 144/160[##############################################----] 145/160[##############################################----] 146/160[##############################################----] 147/160[###############################################---] 148/160t=0.75 s  pressure=12.0 kPa  sphere height=-49.9 mm
+[###############################################---] 149/160[###############################################---] 150/160[################################################--] 151/160[################################################--] 152/160[################################################--] 153/160[#################################################-] 154/160[#################################################-] 155/160[#################################################-] 156/160[##################################################] 157/160[##################################################] 158/160t=0.80 s  pressure=12.8 kPa  sphere height=-49.9 mm
+[##################################################] 159/160[INFO]    [BatchGUI] 160 iterations done in 265.498 s ( 0.602641 FPS).  
+
+[INFO]    [BatchGUI] 160 iterations done in 265.498 s ( 0.602641 FPS).  
+
+[##################################################] 160/160
+[?25h[INFO]    [SofaPython3.Simulation] Sofa.Simulation unload()
+[INFO]    [SofaPython3] Clearing Sofa.Core cache...
+[INFO]    [SofaPython3.Core] Sofa.Core unload()
+[INFO]    [SofaPython3.Helper] Sofa.Helper unload()

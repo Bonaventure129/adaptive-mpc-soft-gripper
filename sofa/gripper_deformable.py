@@ -1,15 +1,21 @@
 """Bellows soft gripper closing on a deformable FEM sphere."""
 import csv
 import os
+import sys
 import numpy as np
 import Sofa
 import Sofa.Core
 
 PROJECT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPTS_DIR = os.path.join(PROJECT, "scripts")
+if SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, SCRIPTS_DIR)
+
 MESH = os.path.join(PROJECT, "meshes", "gripper", "finger.npz")
 OBJECT_MESH = os.path.join(PROJECT, "meshes", "object", "sphere.npz")
 RUN_NAME = os.environ.get("GRIPPER_RUN_NAME", "deformable")
 SAVE_SNAPSHOT = os.environ.get("GRIPPER_SAVE_SNAPSHOT", "0") == "1"
+INSPECT_CONTACTS = os.environ.get("GRIPPER_INSPECT_CONTACTS", "0") == "1"
 MAX_STEPS = int(os.environ.get("GRIPPER_MAX_STEPS", "0"))
 SIM_DURATION = float(os.environ.get("GRIPPER_SIM_DURATION", "3.0"))
 DT = 0.005                     # s, simulation time step
@@ -25,8 +31,29 @@ SPHERE_MASS = 0.005            # kg, light enough for these very soft fingers
 OBJECT_YOUNG = float(os.environ.get("GRIPPER_OBJECT_YOUNG", "100000.0"))
 OBJECT_POISSON = 0.45          # nearly incompressible soft elastic object
 PATCH_CONE_DEG = 25.0          # angular radius around each finger axis for local dimple check
+CONTACT_PROX_M = 0.0022        # proximity fallback matching LocalMinDistance alarmDistance
+CONTACT_SAMPLE_STRIDE = 10     # compute proximity every N steps + final step
 FRICTION = 0.8
 YOUNG = 500000                 # Pa
+
+if INSPECT_CONTACTS:
+    try:
+        from inspect_sofa_contacts import (
+            inspect_contacts,
+            inspect_contact_hierarchy,
+            inspect_contact_pairs,
+            inspect_live_contact,
+        )
+    except ImportError:
+        inspect_contacts = None
+        inspect_contact_hierarchy = None
+        inspect_contact_pairs = None
+        inspect_live_contact = None
+else:
+    inspect_contacts = None
+    inspect_contact_hierarchy = None
+    inspect_contact_pairs = None
+    inspect_live_contact = None
 
 
 class GraspController(Sofa.Core.Controller):
@@ -60,9 +87,22 @@ class GraspController(Sofa.Core.Controller):
 class DataLogger(Sofa.Core.Controller):
     """Writes one CSV row per step, plus a short summary and optional snapshot."""
 
-    def __init__(self, solver, fingers, grasp, rest, obj_rest, dt, **kwargs):
+    def __init__(self, root, solver, fingers, finger_contacts,
+                 sphere_collision_dofs, skin_rest, skin_tris, grasp, rest,
+                 obj_rest, dt, **kwargs):
         Sofa.Core.Controller.__init__(self, **kwargs)
-        self.solver, self.fingers, self.grasp = solver, fingers, grasp
+        self.root = root
+        self.solver = solver
+        self.fingers = fingers
+        self.finger_contacts = finger_contacts
+        self.sphere_collision_dofs = sphere_collision_dofs
+        self.skin_rest = np.asarray(skin_rest, dtype=float)
+        self.skin_rest_center = self.skin_rest.mean(axis=0)
+        self.skin_rest_rad = np.linalg.norm(
+            self.skin_rest - self.skin_rest_center, axis=1
+        )
+        self.skin_tris = np.asarray(skin_tris, dtype=int)
+        self.grasp = grasp
         self.obj_rest = np.asarray(obj_rest, dtype=float)
         self.rest_center = self.obj_rest.mean(axis=0)
         rest_rel = self.obj_rest - self.rest_center
@@ -97,13 +137,24 @@ class DataLogger(Sofa.Core.Controller):
                "obj_kabsch_max_m", "obj_kabsch_rot_deg",
                "obj_radial_comp_m", "obj_kabsch_radial_comp_m",
                "obj_patch_indent0_mm", "obj_patch_indent1_mm",
-               "obj_patch_indent2_mm", "obj_patch_indent_mean_mm"]
+               "obj_patch_indent2_mm", "obj_patch_indent_mean_mm",
+               "contact_nodes0", "contact_nodes1", "contact_nodes2"]
             + [f"pressure{i}_Pa" for i in ids])
         self.first_grip, self.peak = None, 0.0
         self.peak_deform, self.peak_kabsch = 0.0, 0.0
         self.step_count = 0
         self.last_snapshot = None
         self.snapshot_saved = False
+        self.contact_inspected = False
+        self.live_contact_inspected = False
+        self.hierarchy_inspected = False
+        self.pair_contact_inspected = False
+        n_surf = len(self.skin_rest)
+        self.cached_contact = (
+            np.full(n_surf, -1, dtype=int),
+            np.full(n_surf, np.inf, dtype=float),
+            [0] * len(self.finger_contacts),
+        )
 
     def contact_forces(self):
         """Normal force per finger from the object, and net force on it."""
@@ -129,6 +180,31 @@ class DataLogger(Sofa.Core.Controller):
                     else:
                         normal[i] += lam[row]
         return normal, between, total
+
+    def extract_contact_nodes(self, surface_pos, normal):
+        """Associate sphere surface collision nodes with nearest finger."""
+        n_nodes = len(surface_pos)
+        finger_id = np.full(n_nodes, -1, dtype=int)
+        min_dist = np.full(n_nodes, np.inf, dtype=float)
+
+        for i, fc_dofs in enumerate(self.finger_contacts):
+            if normal[i] <= 0.005:
+                continue
+            fc_pos = np.asarray(fc_dofs.position.value, dtype=float)
+            if fc_pos.size == 0:
+                continue
+            diffs = surface_pos[:, None, :] - fc_pos[None, :, :]
+            dists = np.linalg.norm(diffs, axis=2).min(axis=1)
+            active = dists <= CONTACT_PROX_M
+            closer = active & (dists < min_dist)
+            finger_id[closer] = i
+            min_dist[closer] = dists[closer]
+
+        counts = [
+            int(np.sum(finger_id == i))
+            for i in range(len(self.finger_contacts))
+        ]
+        return finger_id, min_dist, counts
 
     @staticmethod
     def _kabsch_transform(src, dst):
@@ -170,8 +246,8 @@ class DataLogger(Sofa.Core.Controller):
                 indents.append(0.0)
         return indents, float(np.mean(indents))
 
-    def compute_deformation(self, pos):
-        """Compute translation-removed, Kabsch-aligned, and local patch metrics."""
+    def compute_deformation(self, pos, surface_pos, normal, t_val, compute_contacts):
+        """Compute Kabsch metrics, local patch dimples, and surface contact info."""
         u = pos - self.obj_rest
         u_mean = u.mean(axis=0)
         u_rel = u - u_mean
@@ -179,6 +255,10 @@ class DataLogger(Sofa.Core.Controller):
         max_disp = float(np.linalg.norm(u, axis=1).max())
         elastic_rms = float(np.sqrt(np.mean(np.sum(u_rel ** 2, axis=1))))
         raw_radial_comp = self._radial_compression(pos, self.obj_rest)
+
+        if compute_contacts and np.all(np.isfinite(surface_pos)) and len(surface_pos) > 0:
+            self.cached_contact = self.extract_contact_nodes(surface_pos, normal)
+        finger_id, min_dist, contact_counts = self.cached_contact
 
         if np.all(np.isfinite(pos)) and len(pos) >= 3:
             try:
@@ -194,16 +274,41 @@ class DataLogger(Sofa.Core.Controller):
                 patch_indents_mm, patch_mean_mm = self._patch_indentations_mm(
                     pos_aligned
                 )
+
+                surface_aligned = (surface_pos @ r_mat.T) + t_vec
+                surface_rad = np.linalg.norm(
+                    surface_aligned - self.skin_rest_center, axis=1
+                )
+                contact_indents_mm = []
+                for i in range(N_FINGERS):
+                    m = finger_id == i
+                    if np.any(m):
+                        val = float(
+                            (self.skin_rest_rad[m] - surface_rad[m]).max() * 1e3
+                        )
+                        contact_indents_mm.append(max(0.0, val))
+                    else:
+                        contact_indents_mm.append(0.0)
+
                 self.last_snapshot = {
-                    "time_s": np.array([self.grasp.time]),
+                    "time_s": np.array([t_val]),
                     "object_young_Pa": np.array([OBJECT_YOUNG]),
                     "obj_rest": self.obj_rest.copy(),
+                    "skin_rest": self.skin_rest.copy(),
+                    "skin_tris": self.skin_tris.copy(),
                     "pos_final": pos.copy(),
+                    "surface_pos_final": surface_pos.copy(),
                     "pos_aligned_final": pos_aligned.copy(),
+                    "surface_aligned_final": surface_aligned.copy(),
                     "R_final": r_mat,
                     "t_final": t_vec,
                     "rot_deg_final": np.array([rot_deg]),
                     "patch_indent_mm_final": np.array(patch_indents_mm),
+                    "contact_finger_id": finger_id.copy(),
+                    "contact_min_dist_m": min_dist.copy(),
+                    "contact_normal_force_N": normal.copy(),
+                    "contact_indent_mm_final": np.array(contact_indents_mm),
+                    "contact_node_counts": np.array(contact_counts, dtype=int),
                 }
             except np.linalg.LinAlgError:
                 kabsch_rms, kabsch_max = elastic_rms, max_disp
@@ -219,7 +324,7 @@ class DataLogger(Sofa.Core.Controller):
         return (mean_disp, max_disp, elastic_rms,
                 kabsch_rms, kabsch_max, rot_deg,
                 raw_radial_comp, kabsch_radial_comp,
-                patch_indents_mm, patch_mean_mm)
+                patch_indents_mm, patch_mean_mm, contact_counts)
 
     def _write_snapshot_if_needed(self):
         if not SAVE_SNAPSHOT or self.snapshot_saved or self.last_snapshot is None:
@@ -232,16 +337,59 @@ class DataLogger(Sofa.Core.Controller):
     def onAnimateEndEvent(self, event):
         t, pressure = self.grasp.time, self.grasp.pressure
         pos = np.asarray(self.grasp.sphere_dofs.position.value, dtype=float)
+        surface_pos = np.asarray(
+            self.sphere_collision_dofs.position.value, dtype=float
+        )
         vel = np.asarray(self.grasp.sphere_dofs.velocity.value, dtype=float)
         position = pos.mean(axis=0)
         velocity = vel.mean(axis=0)
         normal, between, total = self.contact_forces()
         tips = [np.linalg.norm((f.position.value - f.rest_position.value)
                                [self.tip].mean(0)) for f in self.fingers]
+
+        if inspect_contacts is not None and not self.contact_inspected and t >= 0.6:
+            self.contact_inspected = True
+            inspect_contacts(self.root, label=f"active_contact_t={t:.2f}s")
+
+        if (inspect_live_contact is not None
+                and not self.live_contact_inspected
+                and t >= 0.6):
+            self.live_contact_inspected = True
+            inspect_live_contact(
+                self.root, solver=self.solver, label=f"t={t:.2f}s"
+            )
+
+        if (inspect_contact_hierarchy is not None
+                and not self.hierarchy_inspected
+                and t >= 0.6):
+            self.hierarchy_inspected = True
+            inspect_contact_hierarchy(self.root, label=f"t={t:.2f}s")
+
+        if (inspect_contact_pairs is not None
+                and not self.pair_contact_inspected
+                and t >= 0.6):
+            self.pair_contact_inspected = True
+            inspect_contact_pairs(
+                self.root,
+                sphere_col_dofs=self.sphere_collision_dofs,
+                finger_contact_dofs=self.finger_contacts,
+                label=f"t={t:.2f}s",
+            )
+
+        reached_steps = MAX_STEPS > 0 and (self.step_count + 1) >= MAX_STEPS
+        reached_time = SIM_DURATION > 0 and t >= SIM_DURATION - 1e-9
+        is_final_or_snap = SAVE_SNAPSHOT and (reached_steps or reached_time)
+        compute_contacts = (
+            (self.step_count % CONTACT_SAMPLE_STRIDE == 0) or is_final_or_snap
+        )
+
         (mean_disp, max_disp, elastic_rms,
          kabsch_rms, kabsch_max, rot_deg,
          raw_radial_comp, kabsch_radial_comp,
-         patch_indents_mm, patch_mean_mm) = self.compute_deformation(pos)
+         patch_indents_mm, patch_mean_mm,
+         contact_counts) = self.compute_deformation(
+            pos, surface_pos, normal, t, compute_contacts
+        )
         self.peak_deform = max(self.peak_deform, elastic_rms)
         self.peak_kabsch = max(self.peak_kabsch, kabsch_rms)
 
@@ -264,6 +412,7 @@ class DataLogger(Sofa.Core.Controller):
              mean_disp, max_disp, elastic_rms, kabsch_rms, kabsch_max,
              rot_deg, raw_radial_comp, kabsch_radial_comp,
              *patch_indents_mm, patch_mean_mm,
+             *contact_counts,
              *self.grasp.finger_pressures])
         self.file.flush()
         self.latest = {
@@ -283,6 +432,7 @@ class DataLogger(Sofa.Core.Controller):
             "object_raw_radial_compression_m": raw_radial_comp,
             "object_patch_indent_mm": patch_indents_mm,
             "object_patch_indent_mean_mm": patch_mean_mm,
+            "contact_node_counts": contact_counts,
         }
         with open(self.summary, "w") as f:
             f.write(f"time_s: {t:.2f}\ntime_step_s: {self.dt}\n"
@@ -302,15 +452,21 @@ class DataLogger(Sofa.Core.Controller):
                     f"object_kabsch_radial_comp_m: {kabsch_radial_comp:.6f}\n"
                     f"object_patch_indent_mm: {[round(v, 5) for v in patch_indents_mm]}\n"
                     f"object_patch_indent_mean_mm: {patch_mean_mm:.5f}\n"
+                    f"contact_node_counts: {contact_counts}\n"
                     f"fingers_touching: {touching}\nstatus: {status}\n")
 
         self.step_count += 1
-        reached_steps = MAX_STEPS > 0 and self.step_count >= MAX_STEPS
-        reached_time = SIM_DURATION > 0 and t >= SIM_DURATION - 1e-9
         if reached_steps or reached_time:
             self._write_snapshot_if_needed()
 
     def onSimulationEndEvent(self, event):
+        if SAVE_SNAPSHOT and not self.snapshot_saved and self.last_snapshot is not None:
+            surface_pos = np.asarray(
+                self.sphere_collision_dofs.position.value, dtype=float
+            )
+            normal, _, _ = self.contact_forces()
+            pos = np.asarray(self.grasp.sphere_dofs.position.value, dtype=float)
+            self.compute_deformation(pos, surface_pos, normal, self.grasp.time, True)
         self._write_snapshot_if_needed()
         self.close()
 
@@ -418,7 +574,8 @@ def add_finger(root, data, index, angle):
     cavity.addObject("BarycentricMapping", mapForces=True, mapMasses=False)
 
     contact = child("contact", "contact")
-    contact.addObject("MechanicalObject", position="@topology.position")
+    contact_dofs = contact.addObject("MechanicalObject",
+                                      position="@topology.position")
     for model in ("TriangleCollisionModel", "LineCollisionModel",
                   "PointCollisionModel"):
         contact.addObject(model, group=10 + index)
@@ -427,7 +584,7 @@ def add_finger(root, data, index, angle):
     visual = child("visual", "skin")
     visual.addObject("OglModel", src="@topology", color=[0.85, 0.9, 0.95, 1.0])
     visual.addObject("BarycentricMapping", mapForces=False, mapMasses=False)
-    return pressure
+    return pressure, contact_dofs
 
 
 def add_deformable_sphere(root, obj_data):
@@ -455,8 +612,8 @@ def add_deformable_sphere(root, obj_data):
     shape = ball.addChild("collision")
     shape.addObject("MeshTopology", name="topology",
                     position=skin_nodes.tolist(), triangles=skin_tris.tolist())
-    shape.addObject("MechanicalObject", template="Vec3",
-                    position="@topology.position")
+    col_dofs = shape.addObject("MechanicalObject", template="Vec3",
+                               position="@topology.position")
     for model in ("TriangleCollisionModel", "LineCollisionModel",
                   "PointCollisionModel"):
         shape.addObject(model, group=1)
@@ -467,7 +624,7 @@ def add_deformable_sphere(root, obj_data):
                    position=skin_nodes.tolist(), triangles=skin_tris.tolist())
     look.addObject("OglModel", src="@topology", color=[0.6, 0.9, 0.2, 1.0])
     look.addObject("BarycentricMapping", mapForces=False, mapMasses=False)
-    return dofs, weight, nodes
+    return dofs, col_dofs, weight, nodes, skin_nodes, skin_tris
 
 
 def createScene(root):
@@ -513,16 +670,25 @@ def createScene(root):
                    responseParams=f"mu={FRICTION}")
 
     data = np.load(MESH)
-    pressures = [add_finger(root, data, i, 2 * np.pi * i / N_FINGERS)
-                 for i in range(N_FINGERS)]
+    finger_built = [add_finger(root, data, i, 2 * np.pi * i / N_FINGERS)
+                    for i in range(N_FINGERS)]
+    pressures = [p for p, _ in finger_built]
+    finger_contacts = [c for _, c in finger_built]
 
     obj_data = np.load(OBJECT_MESH)
-    sphere_dofs, weight, obj_rest = add_deformable_sphere(root, obj_data)
+    (sphere_dofs, sphere_col_dofs, weight,
+     obj_rest, skin_rest, skin_tris) = add_deformable_sphere(root, obj_data)
 
     add_mount(root)
     grasp = root.addObject(GraspController(pressures, sphere_dofs, weight,
                                            name="controller"))
     fingers = [root.getChild(f"finger{i}").dofs for i in range(N_FINGERS)]
-    root.addObject(DataLogger(solver, fingers, grasp, data["nodes"], obj_rest,
-                              root.dt.value, name="logger"))
+    root.addObject(DataLogger(root, solver, fingers, finger_contacts,
+                              sphere_col_dofs, skin_rest, skin_tris, grasp,
+                              data["nodes"], obj_rest, root.dt.value,
+                              name="logger"))
+
+    if inspect_contacts is not None:
+        inspect_contacts(root, label="scene_init")
+
     return root

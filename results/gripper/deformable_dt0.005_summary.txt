@@ -1,12 +1,21 @@
-time_s: 3.00
+time_s: 5.00
 time_step_s: 0.005
 first_contact_s: 0.27500000000000013
-peak_normal_force_N: 0.0354
-sphere_height_m: -0.0484
-net_contact_force_z_N: 0.0491
+peak_normal_force_N: 0.0356
+sphere_height_m: -0.0479
+net_contact_force_z_N: 0.0490
 sphere_weight_N: 0.0491
-object_elastic_rms_m: 0.001455
+object_young_Pa: 100000.0
+object_elastic_rms_m: 0.001499
 object_peak_elastic_rms_m: 0.001585
+object_kabsch_rms_m: 0.000004
+object_peak_kabsch_rms_m: 0.000005
+object_kabsch_max_m: 0.000042
+object_kabsch_rot_deg: 3.9891
 object_radial_comp_m: 0.000013
+object_kabsch_radial_comp_m: 0.000001
+object_patch_indent_mm: [0.01492, 0.01291, 0.0048]
+object_patch_indent_mean_mm: 0.01088
+contact_node_counts: [15, 14, 18]
 fingers_touching: 3
 status: held

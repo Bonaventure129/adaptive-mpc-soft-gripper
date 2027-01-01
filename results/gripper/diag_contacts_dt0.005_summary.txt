@@ -1,0 +1,21 @@
+time_s: 0.80
+time_step_s: 0.005
+first_contact_s: 0.41500000000000026
+peak_normal_force_N: 0.0145
+sphere_height_m: -0.0499
+net_contact_force_z_N: -0.0000
+sphere_weight_N: 0.0491
+object_young_Pa: 100000.0
+object_elastic_rms_m: 0.000643
+object_peak_elastic_rms_m: 0.000645
+object_kabsch_rms_m: 0.000002
+object_peak_kabsch_rms_m: 0.000002
+object_kabsch_max_m: 0.000020
+object_kabsch_rot_deg: 1.6948
+object_radial_comp_m: 0.000006
+object_kabsch_radial_comp_m: 0.000002
+object_patch_indent_mm: [0.01652, 0.01754, 0.0188]
+object_patch_indent_mean_mm: 0.01762
+contact_node_counts: [13, 12, 11]
+fingers_touching: 3
+status: closing
